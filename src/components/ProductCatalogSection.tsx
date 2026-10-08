@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { PRODUCT_LIST, MANUFACTURER_DIVISIONS, THERAPEUTIC_CATEGORIES } from '../data/mockData';
 import { ArrowRight, Search, ShieldCheck, Tag, Package, Building2, FileCheck2, Filter } from 'lucide-react';
 
@@ -12,6 +12,7 @@ export const ProductCatalogSection: React.FC<ProductCatalogSectionProps> = ({
   onOpenQuoteModal,
   filteredQuery = '',
 }) => {
+  const navigate = useNavigate();
   const [search, setSearch] = useState(filteredQuery);
   const [selectedMfg, setSelectedMfg] = useState('All Manufacturers');
   const [selectedCat, setSelectedCat] = useState('All Categories');
@@ -129,7 +130,7 @@ export const ProductCatalogSection: React.FC<ProductCatalogSectionProps> = ({
           {displayedProducts.map((product) => (
             <div
               key={product.id}
-              onClick={() => onOpenQuoteModal(product.name)}
+              onClick={() => navigate(`/products/${product.id}`)}
               className="group bg-white border border-[#BAE6FD] rounded-xl p-4 flex flex-col justify-between hover:border-[#0284C7] hover:shadow-lg transition-all duration-200 cursor-pointer relative"
             >
               <div>
@@ -194,12 +195,21 @@ export const ProductCatalogSection: React.FC<ProductCatalogSectionProps> = ({
                     <span className="text-[#0369A1] font-semibold text-[11px]">B2B Tender Pack</span>
                   )}
                 </div>
-                <button
-                  type="button"
-                  className="bg-[#E0F2FE] hover:bg-[#0284C7] text-[#0284C7] hover:text-white px-2.5 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer"
-                >
-                  Quote →
-                </button>
+                <div className="flex items-center gap-1.5">
+                  <span className="text-[#0284C7] group-hover:translate-x-0.5 transition-transform text-[11px] font-bold">
+                    Details →
+                  </span>
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onOpenQuoteModal(product.name);
+                    }}
+                    className="bg-[#E0F2FE] hover:bg-[#0284C7] text-[#0284C7] hover:text-white px-2 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer"
+                  >
+                    Quote
+                  </button>
+                </div>
               </div>
             </div>
           ))}

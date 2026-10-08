@@ -10,7 +10,15 @@ import {
   StructureStep,
 } from '../types';
 import { PHARMA_PRODUCTS } from './productData';
-export { MANUFACTURER_DIVISIONS, THERAPEUTIC_CATEGORIES, DOSAGE_FORMS, PHARMA_PRODUCTS } from './productData';
+export {
+  MANUFACTURER_DIVISIONS,
+  THERAPEUTIC_CATEGORIES,
+  DOSAGE_FORMS,
+  PHARMA_PRODUCTS,
+  enrichProduct,
+  getProductById,
+  getRelatedProducts,
+} from './productData';
 
 export const COMPANY_INFO = {
   name: 'Jadon Pharmaceuticals India Private Limited',

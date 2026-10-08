@@ -26,6 +26,13 @@ export interface ProductItem {
   hsnCode?: string;
   countryOfOrigin?: string;
   dosageForm?: string;
+  indications?: string[];
+  therapeuticClass?: string[];
+  routeOfAdministration?: string;
+  storageConditions?: string;
+  regulatorySchedule?: string;
+  clinicalHighlights?: string[];
+  targetDepartments?: string[];
 }
 
 export interface ServiceItem {

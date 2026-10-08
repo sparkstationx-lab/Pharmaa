@@ -1665,3 +1665,307 @@ export const PHARMA_PRODUCTS: ProductItem[] = [
     image: 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=500&auto=format&fit=crop&q=80',
   },
 ];
+
+/**
+ * Enriches product with structured clinical indications, therapeutic classes,
+ * administration routes, storage specifications, and regulatory details.
+ */
+export function enrichProduct(product: ProductItem): ProductItem {
+  const name = product.name.toUpperCase();
+  const desc = product.description.toLowerCase();
+  const cat = product.category.toLowerCase();
+  const form = product.dosageForm || 'Injectables & Infusions';
+
+  let indications: string[] = [];
+  let therapeuticClass: string[] = [];
+  let routeOfAdministration = 'Intravenous Infusion (IV)';
+  let storageConditions = 'Store below 25°C in a dry place. Protect from moisture and direct light.';
+  let regulatorySchedule = 'Schedule H Prescription Drug · CDSCO Registered';
+  let clinicalHighlights: string[] = [];
+  let targetDepartments: string[] = ['Hospital Pharmacy', 'General Medicine', 'Emergency Ward'];
+
+  // 1. Antivirals (Acyclovir)
+  if (name.includes('ACYCLOVIR') || name.includes('SENOVIR')) {
+    indications = [
+      'Severe Herpes Simplex Virus (HSV) encephalitis and mucosal infections in immunocompromised patients',
+      'Initial and recurrent Varicella-Zoster Virus (VZV) infections / severe shingles',
+      'Neonatal Herpes Simplex Virus systemic infection management',
+      'Prophylaxis of cytomegalovirus and herpesvirus in organ and bone marrow transplant recipients',
+    ];
+    therapeuticClass = ['Antiviral Agent', 'Nucleoside Analogue', 'DNA Polymerase Inhibitor'];
+    routeOfAdministration = 'Slow Intravenous Infusion over minimum 1 hour';
+    storageConditions = 'Store below 25°C. Do not refrigerate reconstituted solution.';
+    regulatorySchedule = 'Schedule H Prescription Drug';
+    clinicalHighlights = [
+      'Maintain adequate patient hydration to prevent renal tubular crystallization',
+      'Adjust dosage interval in patients with impaired creatinine clearance',
+      'Supplied with original analytical test release records',
+    ];
+    targetDepartments = ['Infectious Diseases', 'Medical ICU', 'Pediatric Intensive Care', 'Neurology'];
+  }
+  // 2. Human Albumin
+  else if (name.includes('ALBUMIN') || name.includes('SENUMIN') || name.includes('ALBUKIND')) {
+    indications = [
+      'Emergency hypovolemic shock resuscitation and acute intravascular volume depletion',
+      'Severe hypoalbuminemia associated with decompensated liver cirrhosis, ascites, and nephrotic syndrome',
+      'Volume replacement following large-volume therapeutic paracentesis (>5 Liters)',
+      'Adjunct in acute adult respiratory distress syndrome (ARDS) and severe burn shock resuscitation',
+      'Priming fluid for cardiopulmonary bypass circuits in cardiac surgery',
+    ];
+    therapeuticClass = ['Human Plasma Derivative', 'Colloid Volume Expander', 'Sterile Biologic'];
+    routeOfAdministration = 'Intravenous Infusion (IV)';
+    storageConditions = 'Store between 2°C and 8°C (Cold-Chain). Do not freeze. Protect from light.';
+    regulatorySchedule = 'Schedule H Biologic · Cold-Chain Monitored';
+    clinicalHighlights = [
+      'Pure fractionated human plasma pasteurized for viral inactivation (60°C for 10 hours)',
+      'Monitored with continuous multi-probe temperature logger in insulated shipper',
+      'Does not require blood group cross-matching prior to administration',
+    ];
+    targetDepartments = ['Intensive Care Unit (ICU)', 'Surgical Trauma', 'Hepatology', 'Cardiothoracic Surgery'];
+  }
+  // 3. Human Normal Immunoglobulin (IVIG)
+  else if (name.includes('IMMUNOGLOBULIN') || name.includes('IMMUNOSEN') || name.includes('GAMACON') || name.includes('GLOBUGOLD')) {
+    indications = [
+      'Primary Immunodeficiency Diseases (PID) with impaired antibody production',
+      'Immune Thrombocytopenic Purpura (ITP) in children and adults with high risk of bleeding',
+      'Guillain-Barré Syndrome (acute inflammatory demyelinating polyneuropathy)',
+      'Kawasaki Disease in conjunction with acetylsalicylic acid to prevent coronary aneurysms',
+      'Chronic Inflammatory Demyelinating Polyradiculoneuropathy (CIDP) and Multifocal Motor Neuropathy',
+    ];
+    therapeuticClass = ['Human Normal Immunoglobulin (IVIG)', 'Polyvalent Immunotherapy', 'Biologic'];
+    routeOfAdministration = 'Slow Intravenous Infusion with graduated titration';
+    storageConditions = 'Store between 2°C and 8°C (Cold-Chain). Protect from light. Do not freeze.';
+    regulatorySchedule = 'Schedule H Biologic · Strict Batch Traceability';
+    clinicalHighlights = [
+      'Prepared from pooled human plasma negative for HBsAg, HCV, and HIV-1/2 antibodies',
+      'Excursion-insured cold-chain delivery with verified temperature logs',
+      'Pre-medication with antihistamines recommended for susceptible patients',
+    ];
+    targetDepartments = ['Hematology', 'Neurology', 'Pediatric ICU', 'Rheumatology'];
+  }
+  // 4. Carbapenems (Meropenem / Ertapenem)
+  else if (name.includes('MEROPENEM') || name.includes('SENOPENUM') || name.includes('MEPECON') || name.includes('MEROHUGE') || name.includes('ERTASAVE')) {
+    indications = [
+      'Hospital-acquired and ventilator-associated pneumonia (HAP / VAP) caused by multi-drug resistant pathogens',
+      'Complicated intra-abdominal infections (cIAI) including peritonitis and intra-abdominal abscesses',
+      'Complicated urinary tract infections (cUTI) and acute pyelonephritis',
+      'Acute bacterial meningitis in adults and pediatric patients over 3 months',
+      'Empirical treatment of suspected bacterial infections in febrile neutropenic patients',
+    ];
+    therapeuticClass = ['Carbapenem Antibiotic', 'Ultra Broad-Spectrum Beta-Lactam', 'Cell Wall Synthesis Inhibitor'];
+    routeOfAdministration = 'Intravenous Bolus over 3-5 min or Extended Infusion over 3 hours';
+    storageConditions = 'Store below 25°C. Keep vial in outer carton to protect from light.';
+    regulatorySchedule = 'Schedule H1 Antibiotic · Hospital Formulary Reserve';
+    clinicalHighlights = [
+      'Extended infusion protocol optimizes time above MIC (T>MIC) for resistant strains',
+      'Stability up to 24 hours at 2°C–8°C following reconstitution in sterile saline',
+      'Batch Certificate of Analysis confirming potency, clarity, and sterility included',
+    ];
+    targetDepartments = ['Intensive Care Unit (ICU)', 'Pulmonology', 'General Surgery', 'Infectious Diseases'];
+  }
+  // 5. Polymyxins (Colistimethate Sodium / Polymyxin B)
+  else if (name.includes('COLISTIMETHATE') || name.includes('SENCOLIS') || name.includes('CRICOLIST') || name.includes('COLIGYL') || name.includes('POLYMYXIN') || name.includes('SENPOLY') || name.includes('POLIZKTA') || name.includes('POBIX')) {
+    indications = [
+      'Severe bloodstream and respiratory infections caused by multi-drug resistant (MDR) Gram-negative bacilli',
+      'Carbapenem-resistant Enterobacteriaceae (CRE), Acinetobacter baumannii, and Pseudomonas aeruginosa',
+      'Hospital-acquired sepsis and ventilator-associated pneumonia in intensive care units',
+      'Complicated hospital-acquired pyelonephritis and bacteremic urinary tract infections',
+    ];
+    therapeuticClass = ['Polypeptide Reserve Antibacterial', 'Last-Line Gram-Negative Agent', 'Bacterial Cell Membrane Disruptor'];
+    routeOfAdministration = 'Slow Intravenous Infusion / Aerosolized Inhalation (Nebulization for Colistin)';
+    storageConditions = 'Store below 25°C. Protect from moisture and direct light.';
+    regulatorySchedule = 'Schedule H1 Reserve Antibiotic · Critical Care Line';
+    clinicalHighlights = [
+      'Therapeutic drug monitoring recommended to optimize antimicrobial efficacy and manage nephrotoxicity',
+      'Requires loading dose in critically ill patients followed by maintenance dosing adjusted for renal function',
+      'Supplied with verified CoA proving active milligram / million unit equivalency',
+    ];
+    targetDepartments = ['Medical ICU', 'Surgical ICU', 'Trauma Center', 'Nephrology'];
+  }
+  // 6. Glycopeptides (Teicoplanin / Vancomycin)
+  else if (name.includes('TEICOPLANIN') || name.includes('SENOPLANIN') || name.includes('TEICOEXTRA') || name.includes('VANCOMYCIN') || name.includes('SENOVAN') || name.includes('VANOGARD')) {
+    indications = [
+      'Complicated skin and soft-tissue infections (cSSTI) caused by Methicillin-Resistant Staphylococcus aureus (MRSA)',
+      'Hospital-acquired pneumonia and ventilator-associated pneumonia due to documented MRSA',
+      'Infective endocarditis caused by staphylococci or enterococci resistant to penicillins',
+      'Severe osteomyelitis, septic arthritis, and prosthetic joint infections',
+      'Continuous Ambulatory Peritoneal Dialysis (CAPD)-associated peritonitis',
+    ];
+    therapeuticClass = ['Glycopeptide Antibacterial', 'MRSA Targeted Agent', 'Peptidoglycan Synthesis Inhibitor'];
+    routeOfAdministration = 'Slow Intravenous Infusion over 60 min or Deep Intramuscular Injection';
+    storageConditions = 'Store below 25°C. Protect from light.';
+    regulatorySchedule = 'Schedule H Prescription Drug · Hospital Supply';
+    clinicalHighlights = [
+      'Loading dose regimen required on Days 1 to 3 to ensure adequate trough plasma concentrations',
+      'Favorable renal safety profile compared to conventional glycopeptides',
+      '100% manufacturer release with high-purity chromatographic CoA profile',
+    ];
+    targetDepartments = ['Orthopedics', 'Cardiology', 'Critical Care', 'Infectious Diseases'];
+  }
+  // 7. Systemic Antifungals (Amphotericin B / Caspofungin / Micafungin / Posaconazole / Voriconazole / Isavuconazole)
+  else if (name.includes('AMPHOTERICIN') || name.includes('AMFOEVA') || name.includes('AMFOTEROL') || name.includes('CASPOFUNGIN') || name.includes('CASPOCON') || name.includes('MICAFUNGIN') || name.includes('MICACORD') || name.includes('POSACONAZOLE') || name.includes('VORICONAZOLE') || name.includes('ISAVUCONAZOLE')) {
+    indications = [
+      'Invasive Aspergillosis, Invasive Candidiasis, and Candidemia in neutropenic and ICU patients',
+      'Invasive Mucormycosis (Zygomycosis / Black Fungus) in diabetic and immunocompromised hosts',
+      'Cryptococcal meningitis in HIV/AIDS patients as induction therapy',
+      'Empirical antifungal therapy for persistent febrile neutropenia in high-risk hematology patients',
+      'Primary antifungal prophylaxis in hematopoietic stem cell and solid organ transplant recipients',
+    ];
+    therapeuticClass = ['Systemic Antifungal Agent', 'Polyene / Echinocandin / Extended-Spectrum Triazole', 'Fungal Cell Membrane / Wall Inhibitor'];
+    routeOfAdministration = 'Intravenous Infusion via dedicated line with in-line filter / Oral Gastro-Resistant';
+    storageConditions = 'Store at 2°C–8°C (Cold-Chain) for parenteral vials. Protect from light.';
+    regulatorySchedule = 'Schedule H High-Potency Antifungal · Cold-Chain Monitored';
+    clinicalHighlights = [
+      'Liposomal and echinocandin preparations exhibit substantially reduced nephrotoxic liability',
+      'Strict temperature-controlled delivery required for enzyme and micellar integrity',
+      'Complete Certificate of Analysis confirming fungal potency and sterility attached',
+    ];
+    targetDepartments = ['Onco-Hematology', 'Intensive Care Unit (ICU)', 'Organ Transplant Unit', 'Pulmonology'];
+  }
+  // 8. Glycylcyclines (Tigecycline)
+  else if (name.includes('TIGECYCLINE') || name.includes('SENOCYCLINE') || name.includes('TIGICON') || name.includes('TIGECROSS')) {
+    indications = [
+      'Complicated intra-abdominal infections (cIAI) caused by Citrobacter, Enterobacter, E. coli, and Klebsiella',
+      'Complicated skin and skin structure infections (cSSSI) including necrotizing fasciitis and post-surgical wound infections',
+      'Multi-drug resistant Acinetobacter baumannii systemic infections when alternative options are limited',
+    ];
+    therapeuticClass = ['Glycylcycline Antibacterial', '30S Ribosomal Subunit Inhibitor', 'Broad-Spectrum Reserve'];
+    routeOfAdministration = 'Intravenous Infusion over 30 to 60 minutes';
+    storageConditions = 'Store below 25°C. Protect from moisture.';
+    regulatorySchedule = 'Schedule H1 Antibiotic';
+    clinicalHighlights = [
+      'Overcomes classical tetracycline-specific efflux pumps and ribosomal protection resistance mechanisms',
+      'No dosage adjustment required for renal impairment or hemodialysis',
+      'High tissue penetration into bile, peritoneal fluid, and soft tissues',
+    ];
+    targetDepartments = ['Intensive Care Unit (ICU)', 'General Surgery', 'Plastic Surgery', 'Infectious Diseases'];
+  }
+  // 9. Anticoagulants (Enoxaparin / Heparin)
+  else if (name.includes('ENOXAPARIN') || name.includes('SENOXAPARIN') || name.includes('ANXACORD') || name.includes('ENOXAWAYS') || name.includes('HEPARIN') || name.includes('SENOHEP')) {
+    indications = [
+      'Prophylaxis of venous thromboembolic disease (VTE) in surgical and acute medically ill patients',
+      'Treatment of acute Deep Vein Thrombosis (DVT) with or without Pulmonary Embolism (PE)',
+      'Treatment of acute coronary syndrome: Unstable Angina, Non-ST-Segment Elevation MI (NSTEMI), and STEMI',
+      'Prevention of thrombus formation in extracorporeal circulation during hemodialysis',
+    ];
+    therapeuticClass = ['Low-Molecular-Weight Heparin (LMWH)', 'Antithrombotic Agent', 'Factor Xa Inhibitor'];
+    routeOfAdministration = 'Subcutaneous (SC) Injection / IV Bolus in STEMI';
+    storageConditions = 'Store below 25°C. Do not freeze. Keep pre-filled syringes in blister pack.';
+    regulatorySchedule = 'Schedule H Prescription Drug';
+    clinicalHighlights = [
+      'Supplied in ready-to-administer Pre-Filled Syringes (PFS) with needle guard safety mechanism',
+      'Predictable antithrombotic response without mandatory routine anti-Xa monitoring in standard weight patients',
+      'Dose reduction required in severe renal impairment (CrCl < 30 mL/min)',
+    ];
+    targetDepartments = ['Cardiology', 'Orthopedics', 'General Surgery', 'Critical Care Medicine'];
+  }
+  // 10. Gastro / PPIs (Pantoprazole / Esomeprazole / Rabeprazole)
+  else if (name.includes('PANTOPRAZOLE') || name.includes('SENPRAZOLE') || name.includes('PZOF') || name.includes('PANTARS') || name.includes('ESOMEPRAZOLE') || name.includes('SENESO') || name.includes('RABEPRAZOLE') || name.includes('RABSENOLE')) {
+    indications = [
+      'Emergency control of acute upper gastrointestinal bleeding secondary to gastric or duodenal peptic ulcers',
+      'Stress ulcer prophylaxis (SUP) in critically ill patients requiring mechanical ventilation or with coagulopathy',
+      'Severe erosive gastroesophageal reflux disease (GERD) with esophageal complications',
+      'Zollinger-Ellison syndrome and other pathological hypersecretory gastric conditions',
+    ];
+    therapeuticClass = ['Proton Pump Inhibitor (PPI)', 'Gastric Acid Suppressant', 'H+/K+-ATPase Inhibitor'];
+    routeOfAdministration = form.includes('Tablet') ? 'Oral Administration (PO)' : 'Slow IV Injection over 2-15 min or Continuous Infusion';
+    storageConditions = 'Store below 25°C. Keep vial/blister in outer carton protected from light.';
+    regulatorySchedule = 'Schedule H Prescription Drug';
+    clinicalHighlights = [
+      'Rapid sustained elevation of intragastric pH above 6.0 promotes platelet aggregation and clot stabilization',
+      'Minimal cytochrome P450 drug interactions compared to older antisecretory formulations',
+      'Certified batch CoA verifying optical clarity and dissolution profiles included',
+    ];
+    targetDepartments = ['Gastroenterology', 'Intensive Care Unit (ICU)', 'Emergency Medicine', 'General Surgery'];
+  }
+  // 11. Anesthesia & Emergency (Atracurium / Midazolam / Terlipressin / Amiodarone)
+  else if (name.includes('ATRACURIUM') || name.includes('ATRASEN') || name.includes('MIDAZOLAM') || name.includes('SENOZOLAM') || name.includes('TERLIPRESSIN') || name.includes('SENLIPRESSIN') || name.includes('AMIODARONE') || name.includes('SENODARONE')) {
+    indications = [
+      'Neuromuscular blockade for endotracheal intubation and mechanical ventilation during surgery (Atracurium)',
+      'Conscious sedation, anesthesia premedication, and acute refractory status epilepticus control (Midazolam)',
+      'Acute management of bleeding gastroesophageal varices and Type 1 Hepatorenal Syndrome (Terlipressin)',
+      'Hemodynamically unstable ventricular tachycardia and ventricular fibrillation refractory to defibrillation (Amiodarone)',
+    ];
+    therapeuticClass = ['Critical Care & Anesthetic Agent', 'Vasoconstrictor / Sedative / Antiarrhythmic'];
+    routeOfAdministration = 'Intravenous Bolus or Continuous Controlled Infusion';
+    storageConditions = name.includes('ATRA') ? 'Store between 2°C and 8°C (Cold-Chain). Protect from light.' : 'Store below 25°C protected from light.';
+    regulatorySchedule = 'Schedule H / H1 Hospital Use Only';
+    clinicalHighlights = [
+      'Atracurium undergoes non-enzymatic Hofmann elimination, making it ideal in hepatic/renal insufficiency',
+      'Terlipressin provides sustained splanchnic vasoconstriction with favorable duration of action',
+      'Direct manufacturer release with high-precision analytical assay certification',
+    ];
+    targetDepartments = ['Anesthesiology', 'Operation Theatres (OT)', 'Critical Care (ICU)', 'Emergency Trauma'];
+  }
+  // 12. Clinical Nutrition / Bone / Joint Care (Vitabionics / Mscians / Aviral)
+  else if (cat.includes('nutrition') || cat.includes('joint') || name.includes('CALCINICS') || name.includes('NUTRANICS') || name.includes('CISSNICS') || name.includes('JOINT') || name.includes('COLLAGEN') || name.includes('MSC')) {
+    indications = [
+      'Treatment and correction of documented Vitamin D3 deficiency and secondary hyperparathyroidism',
+      'Management of osteopenia, senile osteoporosis, and post-menopausal bone mineral density loss',
+      'Accelerated bone healing and osteogenesis following fractures or orthopedic implant surgery',
+      'Cartilage protection, synovial lubrication, and joint mobility enhancement in osteoarthritis',
+      'Adjunct nutritional replenishment in chronic convalescence, post-operative recovery, and geriatric care',
+    ];
+    therapeuticClass = ['Bone Mineral Restorative', 'Orthopedic Chondroprotective', 'Nutraceutical / Vitamin Supplement'];
+    routeOfAdministration = form.includes('Gel') ? 'Topical Cutaneous Application' : form.includes('Liquid') ? 'Oral Liquid Solution (PO)' : 'Oral Tablet / Capsule (PO)';
+    storageConditions = 'Store in a cool, dry place below 25°C. Protect from direct heat, sunlight, and moisture.';
+    regulatorySchedule = 'Dietary Supplement / FSSAI & CDSCO Compliant Formulation';
+    clinicalHighlights = [
+      'High-bioavailability calcium complexes minimize gastrointestinal discomfort and bloating',
+      'Synergistic combination of Vitamin K2-7 directs calcium into bone matrix rather than vascular walls',
+      'Manufactured in WHO-GMP certified facilities with strict purity and heavy metal test limits',
+    ];
+    targetDepartments = ['Orthopedics', 'Rheumatology', 'Endocrinology', 'Geriatrics', 'Sports Medicine'];
+  }
+  // 13. Other Antibiotics & Specialty Vials
+  else {
+    indications = [
+      'Empirical and culture-guided therapy for serious bacterial infections in hospitalized patients',
+      'Complicated respiratory tract, intra-abdominal, and urinary tract infections',
+      'Bacteremia, septicemia, and systemic infections with susceptibility to the formulation',
+      'Pre- and peri-operative antimicrobial prophylaxis in high-risk surgical procedures',
+    ];
+    therapeuticClass = ['Hospital-Grade Antibacterial', 'Infectious Disease Formulation'];
+    routeOfAdministration = form.includes('Tablet') ? 'Oral Administration (PO)' : 'Intravenous Infusion / Injection';
+    storageConditions = 'Store below 25°C in original packaging. Protect from light and moisture.';
+    regulatorySchedule = 'Schedule H Prescription Formulation';
+    clinicalHighlights = [
+      'Procured directly from authorized primary manufacturer production lines',
+      'Certified batch release dossier and manufacturer CoA attached to invoice',
+      'Compliant with Drugs and Cosmetics Act and CDSCO wholesale standards',
+    ];
+    targetDepartments = ['Hospital Pharmacy', 'General Medicine', 'Surgical Wards', 'Emergency Care'];
+  }
+
+  return {
+    ...product,
+    indications: product.indications || indications,
+    therapeuticClass: product.therapeuticClass || therapeuticClass,
+    routeOfAdministration: product.routeOfAdministration || routeOfAdministration,
+    storageConditions: product.storageConditions || storageConditions,
+    regulatorySchedule: product.regulatorySchedule || regulatorySchedule,
+    clinicalHighlights: product.clinicalHighlights || clinicalHighlights,
+    targetDepartments: product.targetDepartments || targetDepartments,
+  };
+}
+
+/**
+ * Get product by ID with full clinical metadata
+ */
+export function getProductById(id: string): ProductItem | undefined {
+  const found = PHARMA_PRODUCTS.find((p) => p.id === id || p.code.toLowerCase() === id.toLowerCase());
+  return found ? enrichProduct(found) : undefined;
+}
+
+/**
+ * Get related products based on category or division
+ */
+export function getRelatedProducts(productId: string, limit = 4): ProductItem[] {
+  const current = PHARMA_PRODUCTS.find((p) => p.id === productId);
+  if (!current) return PHARMA_PRODUCTS.slice(0, limit);
+
+  return PHARMA_PRODUCTS
+    .filter((p) => p.id !== productId && (p.category === current.category || p.division === current.division))
+    .slice(0, limit);
+}
+

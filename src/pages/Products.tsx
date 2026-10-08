@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import {
   PHARMA_PRODUCTS,
   MANUFACTURER_DIVISIONS,
@@ -32,6 +32,7 @@ export const Products: React.FC<ProductsProps> = ({
   onOpenQuoteModal,
   onOpenMeetingModal,
 }) => {
+  const navigate = useNavigate();
   const [search, setSearch] = useState('');
   const [selectedMfg, setSelectedMfg] = useState('All Manufacturers');
   const [selectedCategory, setSelectedCategory] = useState('All Categories');
@@ -264,7 +265,8 @@ export const Products: React.FC<ProductsProps> = ({
               {filteredProducts.map((product) => (
                 <div
                   key={product.id}
-                  className="bg-white border border-[#BAE6FD] rounded-2xl p-5 shadow-xs hover:border-[#0284C7] hover:shadow-lg transition-all duration-200 flex flex-col justify-between group"
+                  onClick={() => navigate(`/products/${product.id}`)}
+                  className="bg-white border border-[#BAE6FD] rounded-2xl p-5 shadow-xs hover:border-[#0284C7] hover:shadow-lg transition-all duration-200 flex flex-col justify-between group cursor-pointer"
                 >
                   <div>
                     {/* Image & Division Tag */}
@@ -349,14 +351,21 @@ export const Products: React.FC<ProductsProps> = ({
                       )}
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => handleQuoteClick(product.name)}
-                      className="inline-flex items-center gap-1.5 bg-[#0284C7] hover:bg-[#0369A1] text-white font-semibold text-xs px-3.5 py-2 rounded-xl transition-all cursor-pointer shadow-xs font-mono-ui"
-                    >
-                      <span>Get Quote</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </button>
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-[#0284C7] group-hover:translate-x-0.5 transition-transform text-xs font-mono-ui font-bold">
+                        Details →
+                      </span>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleQuoteClick(product.name);
+                        }}
+                        className="inline-flex items-center gap-1 bg-[#E0F2FE] hover:bg-[#0284C7] text-[#0284C7] hover:text-white font-semibold text-xs px-2.5 py-1.5 rounded-lg transition-all cursor-pointer font-mono-ui"
+                      >
+                        <span>Quote</span>
+                      </button>
+                    </div>
                   </div>
                 </div>
               ))}

@@ -14,6 +14,7 @@ import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Services } from './pages/Services';
 import { Products } from './pages/Products';
+import { ProductDetail } from './pages/ProductDetail';
 import { Markets } from './pages/Markets';
 import { Insights } from './pages/Insights';
 import { Contact } from './pages/Contact';
@@ -85,6 +86,15 @@ function AppContent() {
           path="/products"
           element={
             <Products
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
+        <Route
+          path="/products/:id"
+          element={
+            <ProductDetail
               onOpenQuoteModal={handleOpenQuoteModal}
               onOpenMeetingModal={handleOpenMeetingModal}
             />
