@@ -81,7 +81,15 @@ function AppContent() {
           }
         />
         <Route path="/services" element={<Services />} />
-        <Route path="/products" element={<Products />} />
+        <Route
+          path="/products"
+          element={
+            <Products
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
         <Route path="/markets" element={<Markets />} />
         <Route path="/insights" element={<Insights />} />
         <Route path="/contact" element={<Contact />} />

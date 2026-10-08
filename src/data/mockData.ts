@@ -9,6 +9,8 @@ import {
   LeadershipProfile,
   StructureStep,
 } from '../types';
+import { PHARMA_PRODUCTS } from './productData';
+export { MANUFACTURER_DIVISIONS, THERAPEUTIC_CATEGORIES, DOSAGE_FORMS, PHARMA_PRODUCTS } from './productData';
 
 export const COMPANY_INFO = {
   name: 'Jadon Pharmaceuticals India Private Limited',
@@ -126,88 +128,7 @@ export const STRUCTURE_STEPS: StructureStep[] = [
   },
 ];
 
-export const PRODUCT_LIST: ProductItem[] = [
-  {
-    id: 'prod-01',
-    category: 'Critical Care Therapeutics',
-    name: 'Specialty Injectable Solution',
-    description: 'Hospital-grade critical care formulation supplied with batch traceability, CoA, and calibrated thermal packout.',
-    image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-CC-01',
-  },
-  {
-    id: 'prod-02',
-    category: 'Plasma & Blood Derivatives',
-    name: 'Human Albumin & Factor Infusions',
-    description: 'Validated 2°C–8°C biological line with end-to-end data logging, cold-room handling, and institutional batch release.',
-    image: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-PL-02',
-  },
-  {
-    id: 'prod-03',
-    category: 'Hospital-Grade Formulations',
-    name: 'Broad-Spectrum Antimicrobial Vials',
-    description: 'Lyophilized anti-infectives sourced under authorized manufacturer agreements for intensive care and surgical units.',
-    image: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-HF-03',
-  },
-  {
-    id: 'prod-04',
-    category: 'Oncology & Immunosuppressants',
-    name: 'Targeted Specialty Oncology Series',
-    description: 'Concord Biotech (INCA) & Senores authorized lines supplied with verified batch documentation and secure chain of custody.',
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-ON-04',
-  },
-  {
-    id: 'prod-05',
-    category: 'Nephrology & Organ Care',
-    name: 'Specialized Dialysis & Renal Infusions',
-    description: 'Hospital institutional packs maintained under continuous batch logging and rapid dispatch corridors from Gwalior depot.',
-    image: 'https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-NP-05',
-  },
-  {
-    id: 'prod-06',
-    category: 'Emergency & Anesthesia',
-    name: 'Pre-Filled Resuscitation Ampoules',
-    description: 'Vital critical-response therapeutics supplied directly to hospital pharmacies and surgical emergency departments.',
-    image: 'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-EM-06',
-  },
-  {
-    id: 'prod-07',
-    category: 'Hospital Pharmacy Wholesale',
-    name: 'Cardiovascular Infusions & Tablets',
-    description: 'High-turnover hospital oral and injectable lines supplied with GST invoices, batch records, and compliance dossiers.',
-    image: 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-CV-07',
-  },
-  {
-    id: 'prod-08',
-    category: 'Specialty Biologics',
-    name: 'Recombinant Biological Line',
-    description: 'Active 2°C–8°C telemetry maintained therapeutics for tertiary care hospital networks and specialized clinics.',
-    image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-BIO-08',
-  },
-  {
-    id: 'prod-09',
-    category: 'Institutional Procurement',
-    name: 'Government & Military Tender Pack',
-    description: 'High-volume tender packaging prepared for public health boards, military medical stores, and pooled procurement desks.',
-    image: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-TD-09',
-  },
-  {
-    id: 'prod-10',
-    category: 'Clinical Care Consumables',
-    name: 'Sterile Parenteral Electrolyte Packs',
-    description: 'Certified intravenous clinical infusions handled with rigorous WHO-GDP quality verification and zero-damage freight.',
-    image: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=500&auto=format&fit=crop&q=80',
-    code: 'JP-CL-10',
-  },
-];
+export const PRODUCT_LIST: ProductItem[] = PHARMA_PRODUCTS;
 
 export const MARQUEE_CATEGORIES = [
   'Critical Care Formulations',

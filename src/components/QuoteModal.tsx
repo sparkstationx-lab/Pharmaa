@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, CheckCircle2, Send, ShieldCheck, Lock } from 'lucide-react';
 import logoImg from '../assets/logo1.jpg';
 
@@ -24,6 +24,12 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({ isOpen, onClose, initial
     deliveryState: 'Madhya Pradesh',
     notes: '',
   });
+
+  useEffect(() => {
+    if (initialQuery) {
+      setFormData((prev) => ({ ...prev, itemSpec: initialQuery }));
+    }
+  }, [initialQuery, isOpen]);
 
   if (!isOpen) return null;
 

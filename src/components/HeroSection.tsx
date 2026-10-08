@@ -3,7 +3,7 @@ import { HERO_STATS } from '../data/mockData';
 import { ArrowRight, Search } from 'lucide-react';
 
 interface HeroSectionProps {
-  onOpenQuoteModal: () => void;
+  onOpenQuoteModal: (query?: string) => void;
   onSearch: (query: string) => void;
 }
 
@@ -129,7 +129,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuoteModal, onSe
         {/* CTA Buttons Row */}
         <div id="hero-cta-group" className="flex flex-wrap items-center gap-3.5 mb-12">
           <button
-            onClick={onOpenQuoteModal}
+            onClick={() => onOpenQuoteModal()}
             className="inline-flex items-center gap-2 bg-white hover:bg-[#F0F9FF] text-[#0284C7] font-bold text-sm sm:text-base px-6 py-3.5 rounded-[4px] transition-colors shadow-sm cursor-pointer"
           >
             <span>Request Institutional Quote</span>

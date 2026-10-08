@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { HeroSection } from '../components/HeroSection';
 import { TrustBadgeRow } from '../components/TrustBadgeRow';
 import { OperationsCollageSection } from '../components/OperationsCollageSection';
-import { LeadershipSection } from '../components/LeadershipSection';
 import { StructureSection } from '../components/StructureSection';
 import { ProductCatalogSection } from '../components/ProductCatalogSection';
 import { SupplyIntegritySection } from '../components/SupplyIntegritySection';
@@ -39,7 +38,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenQuoteModal, onOpenMeetingModal
     <main id="main-content" className="flex-1">
       {/* Hero Section */}
       <HeroSection
-        onOpenQuoteModal={() => onOpenQuoteModal()}
+        onOpenQuoteModal={(q?: string) => onOpenQuoteModal(q)}
         onSearch={handleHeroSearch}
       />
 
@@ -49,15 +48,12 @@ export const Home: React.FC<HomeProps> = ({ onOpenQuoteModal, onOpenMeetingModal
       {/* 01 · Gwalior Central Depot & Operations Collage */}
       <OperationsCollageSection />
 
-      {/* Executive Leadership: Aman Jadon, Achal Jadon, Radhe Shyam Jadon */}
-      <LeadershipSection />
-
       {/* How We're Structured & Operational Roadmap */}
       <StructureSection />
 
       {/* 02 · Hospital-Grade Formulations & Critical-Care Portfolio */}
       <ProductCatalogSection
-        onOpenQuoteModal={() => onOpenQuoteModal()}
+        onOpenQuoteModal={(q?: string) => onOpenQuoteModal(q)}
         filteredQuery={searchQuery}
       />
 

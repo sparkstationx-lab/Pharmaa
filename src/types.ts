@@ -14,8 +14,18 @@ export interface ProductItem {
   category: string;
   name: string;
   description: string;
-  image: string;
+  image?: string;
   code: string;
+  strength?: string;
+  packaging?: string;
+  mrp?: number | string;
+  price?: number | string;
+  mfg?: string;
+  division?: string;
+  gstPct?: string;
+  hsnCode?: string;
+  countryOfOrigin?: string;
+  dosageForm?: string;
 }
 
 export interface ServiceItem {
