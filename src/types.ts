@@ -9,6 +9,24 @@ export interface StatItem {
   label: string;
 }
 
+export interface ClinicalGuidelineItem {
+  title: string;
+  detail: string;
+  badge?: string;
+}
+
+export interface PharmacologicalProfile {
+  mechanismOfAction: string;
+  pharmacodynamics?: string;
+  pharmacokinetics?: {
+    halfLife?: string;
+    proteinBinding?: string;
+    metabolism?: string;
+    elimination?: string;
+  };
+  targetSpectrumOrReceptors?: string[];
+}
+
 export interface ProductItem {
   id: string;
   category: string;
@@ -33,6 +51,11 @@ export interface ProductItem {
   regulatorySchedule?: string;
   clinicalHighlights?: string[];
   targetDepartments?: string[];
+  pharmacology?: PharmacologicalProfile;
+  dosingGuidelines?: ClinicalGuidelineItem[];
+  renalHepaticAdjustment?: string;
+  monitoringParameters?: string[];
+  contraindications?: string[];
 }
 
 export interface ServiceItem {
