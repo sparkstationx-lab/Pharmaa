@@ -17,8 +17,9 @@ interface NavItemDef {
 const NAV_ITEMS: NavItemDef[] = [
   { label: 'Home', path: '/' },
   { label: 'About', path: '/about' },
-  { label: 'Services', path: '/services' },
   { label: 'Products', path: '/products' },
+  { label: 'Certificates', path: '/certificates' },
+  { label: 'Services', path: '/services' },
   { label: 'Markets', path: '/markets' },
   { label: 'Insights', path: '/insights' },
   { label: 'Contact', path: '/contact' },

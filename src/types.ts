@@ -103,3 +103,24 @@ export interface StructureStep {
   details: string;
 }
 
+export interface CertificateItem {
+  id: string;
+  title: string;
+  shortTitle: string;
+  licenseNumber: string;
+  category: 'drug-license' | 'quality-gdp' | 'cold-chain' | 'distribution-authorization' | 'tax-corporate';
+  categoryLabel: string;
+  issuingAuthority: string;
+  validity: string;
+  issueDate: string;
+  status: 'Active & Verified' | 'Statutory Valid' | 'Renewed';
+  scope: string;
+  keyPoints: string[];
+  authorizedPerson: string;
+  sealColor?: string;
+  isUploadedByUser?: boolean;
+  uploadedImageUrl?: string;
+  documentType: string;
+  verificationBadge: string;
+}
+

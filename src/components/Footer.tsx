@@ -61,6 +61,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal, onOpenMeetingM
               <li><Link to="/about" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">About Us &amp; Depot</Link></li>
               <li><Link to="/services" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">Specialty Services</Link></li>
               <li><Link to="/products" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">Pharmaceutical Products</Link></li>
+              <li><Link to="/certificates" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors font-medium text-[#0369A1]">Regulatory Certificates &amp; Licenses</Link></li>
               <li><Link to="/markets" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">PAN-India Markets</Link></li>
               <li><Link to="/insights" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">Regulatory Insights</Link></li>
               <li><Link to="/contact" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-[#0284C7] transition-colors">Contact Central Depot</Link></li>

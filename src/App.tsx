@@ -19,6 +19,7 @@ import { Markets } from './pages/Markets';
 import { Insights } from './pages/Insights';
 import { Contact } from './pages/Contact';
 import { BookMeeting } from './pages/BookMeeting';
+import { Certificates } from './pages/Certificates';
 
 function AppContent() {
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
@@ -95,6 +96,24 @@ function AppContent() {
           path="/products/:id"
           element={
             <ProductDetail
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
+        <Route
+          path="/certificates"
+          element={
+            <Certificates
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
+        <Route
+          path="/certificate"
+          element={
+            <Certificates
               onOpenQuoteModal={handleOpenQuoteModal}
               onOpenMeetingModal={handleOpenMeetingModal}
             />

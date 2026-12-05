@@ -590,6 +590,18 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                   <span className="text-[#082F49] font-medium">Licensed B2B buyers onboarding only (Form 20B/21B &amp; GSTIN)</span>
                 </div>
               </div>
+
+              {/* Link to Dedicated Certificates Page */}
+              <div className="pt-2">
+                <Link
+                  to="/certificates"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0284C7] text-white hover:bg-[#0369A1] transition-all font-semibold text-xs font-mono-ui shadow-sm hover:shadow-md"
+                >
+                  <FileCheck2 className="w-4 h-4" />
+                  <span>Inspect Official Drug Licenses &amp; Certificates</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
             </div>
 
             {/* Right Photo Block with Temperature Telemetry Overlay */}

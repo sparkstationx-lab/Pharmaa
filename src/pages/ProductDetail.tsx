@@ -896,6 +896,21 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                 </div>
               </div>
             </div>
+
+            {/* Direct Verification Banner */}
+            <div className="mt-8 pt-6 border-t border-[#BAE6FD]/80 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-2 text-xs font-mono-ui text-[#082F49]">
+                <BadgeCheck className="w-4 h-4 text-[#0284C7]" />
+                <span>CDSCO Wholesale Drug License: <strong>Wholesale-819-A</strong> · Form 20B &amp; 21B Authorized</span>
+              </div>
+              <Link
+                to="/certificates"
+                className="inline-flex items-center gap-1.5 text-xs font-mono-ui font-semibold text-[#0284C7] hover:text-[#0369A1] transition-colors"
+              >
+                <span>Inspect Regulatory Certificates &amp; Licenses</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

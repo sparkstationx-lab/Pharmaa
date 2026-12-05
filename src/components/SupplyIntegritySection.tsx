@@ -1,5 +1,6 @@
 import React from 'react';
-import { ShieldCheck, FileCheck2, ThermometerSnowflake, UserCheck, CheckCircle2, Lock } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ShieldCheck, FileCheck2, ThermometerSnowflake, UserCheck, CheckCircle2, Lock, ArrowRight } from 'lucide-react';
 
 export const SupplyIntegritySection: React.FC = () => {
   const compliancePoints = [
@@ -89,7 +90,7 @@ export const SupplyIntegritySection: React.FC = () => {
         </div>
 
         {/* Institutional Verification Notice Banner */}
-        <div className="bg-white border-l-4 border-l-[#0284C7] border border-[#BAE6FD] rounded-[8px] p-4.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-2xs">
+        <div className="bg-white border-l-4 border-l-[#0284C7] border border-[#BAE6FD] rounded-[8px] p-4.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-2xs mb-6">
           <div className="flex items-center gap-3">
             <Lock className="w-5 h-5 text-[#0284C7] shrink-0" />
             <div className="text-xs sm:text-sm text-[#082F49]">
@@ -100,6 +101,18 @@ export const SupplyIntegritySection: React.FC = () => {
           <span className="font-mono-ui text-[11px] text-[#0284C7] font-semibold bg-[#E0F2FE] px-3 py-1 rounded-[4px] shrink-0">
             Mandatory KYC: DL + GST
           </span>
+        </div>
+
+        {/* Link to Dedicated Certificates Page */}
+        <div className="flex justify-center">
+          <Link
+            to="/certificates"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#0284C7] text-white hover:bg-[#0369A1] transition-all font-semibold text-xs font-mono-ui shadow-sm hover:shadow-md group"
+          >
+            <FileCheck2 className="w-4 h-4 text-[#BAE6FD]" />
+            <span>Inspect All Regulatory Certificates &amp; Licenses (Form 20B/21B, WHO-GDP, ISO 9001)</span>
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+          </Link>
         </div>
       </div>
     </section>
