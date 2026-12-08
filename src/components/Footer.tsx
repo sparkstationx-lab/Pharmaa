@@ -37,11 +37,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenQuoteModal, onOpenMeetingM
               </div>
             </Link>
 
-            <p className="text-sm text-[#475569] leading-relaxed mb-5 max-w-[340px]">
-              A CDSCO-authorized pharmaceutical wholesale enterprise operating under Wholesale License
-              Wholesale-819-A. Direct distribution relationships with Senores Pharmaceuticals and Concord
-              Biotech (INCA), providing hospitals, clinics, and pharmacies nationwide with 2°C–8°C
-              cold-chain integrity and full batch traceability.
+            <p className="text-sm text-[#475569] leading-snug mb-5 max-w-[320px]">
+              CDSCO-authorized B2B pharmaceutical wholesale &amp; 2°C–8°C cold-chain hub in Gwalior (M.P.).
             </p>
 
             <div className="bg-[#F0F9FF] border border-[#0284C7]/20 rounded-[6px] p-3 text-xs font-mono-ui text-[#0369A1] space-y-1">

@@ -4,26 +4,26 @@ import { Network, Warehouse, ThermometerSnowflake, Hospital, Check, Calendar, Ar
 
 export const StructureSection: React.FC = () => {
   const operations = [
-    { label: 'Wholesale Distribution', desc: 'CDSCO-authorized wholesale under License Wholesale-819-A.' },
-    { label: 'WHO-GDP Warehousing', desc: 'Centralized facility in Gwalior (M.P.) with validated storage zones.' },
-    { label: 'Cold-Chain Logistics', desc: 'Unbroken 2°C–8°C active temperature telemetry monitoring.' },
-    { label: 'Inventory Management', desc: 'Real-time batch traceability and manufacturer Certificate of Analysis (CoA).' },
-    { label: 'Institutional Procurement', desc: 'Direct supply to Government, Military, and Corporate Healthcare tenders.' },
-    { label: 'PAN-India Delivery Network', desc: 'Fast, secure dispatch corridors to hospitals, clinics, and pharmacies.' },
+    { label: 'Wholesale Distribution', desc: 'CDSCO License Wholesale-819-A.' },
+    { label: 'WHO-GDP Warehousing', desc: 'Validated storage zones in Gwalior (M.P.).' },
+    { label: 'Cold-Chain Logistics', desc: '2°C–8°C active temperature telemetry.' },
+    { label: 'Inventory Management', desc: 'Batch traceability & manufacturer CoAs.' },
+    { label: 'Institutional Procurement', desc: 'Government, Military & Corporate tenders.' },
+    { label: 'PAN-India Delivery', desc: 'Direct corridors to hospitals & pharmacies.' },
   ];
 
   const milestones = [
     {
       year: '2024',
-      badge: 'Completed Expansion',
+      badge: 'Completed',
       title: 'Regional Logistics Depots Expansion',
-      desc: 'Expanded regional distribution satellite hubs to accelerate delivery speed and localized stock availability across key healthcare zones.',
+      desc: 'Added regional satellite hubs for faster localized dispatch.',
     },
     {
       year: '2026',
-      badge: 'Active Deployment',
-      title: 'Institutional Client Portal Integration',
-      desc: 'Seamless digital platform enabling hospital procurement teams to view live stock, track temperature-controlled consignments, and download batch CoAs instantly.',
+      badge: 'Active',
+      title: 'Institutional Client Portal',
+      desc: 'Live stock visibility, consignment tracking, and instant CoA downloads.',
     },
   ];
 
@@ -41,14 +41,10 @@ export const StructureSection: React.FC = () => {
           </span>
           <h2
             id="structure-title"
-            className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3"
+            className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2]"
           >
             How We're Structured: Source to Bedside.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            Our operational model bridges authorized pharmaceutical manufacturers with clinical institutions
-            through a regulated, cold-chain compliant distribution infrastructure.
-          </p>
         </div>
 
         {/* Visual Value-Chain Flow Pipeline */}
@@ -94,12 +90,9 @@ export const StructureSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* 6 Operational Capabilities */}
           <div className="lg:col-span-7 bg-white border border-[#BAE6FD] rounded-[12px] p-6 sm:p-7 shadow-xs">
-            <h3 className="font-editorial text-2xl font-bold text-[#0369A1] mb-2">
+            <h3 className="font-editorial text-2xl font-bold text-[#0369A1] mb-5">
               Core Operational Capabilities
             </h3>
-            <p className="text-xs sm:text-sm text-[#475569] mb-6">
-              CDSCO wholesale compliance meets active temperature preservation and automated inventory tracking.
-            </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {operations.map((op, idx) => (

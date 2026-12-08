@@ -51,18 +51,11 @@ export const ProductCatalogSection: React.FC<ProductCatalogSectionProps> = ({
           <span className="block font-mono-ui text-xs uppercase tracking-[0.14em] text-[#0369A1] font-bold mb-2">
             02 · Regulated Formulations · Direct Manufacturer Sourcing
           </span>
-          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3">
+          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-2">
             Hospital-Grade &amp; Critical-Care Portfolio.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            Supplying intensive care units, oncology departments, and hospital pharmacies nationwide with authorized lines from premier pharmaceutical manufacturers including{' '}
-            <strong className="text-[#0369A1] font-semibold">Senores Pharmaceuticals</strong>,{' '}
-            <strong className="text-[#0369A1] font-semibold">Concord Biotech (INCA)</strong>,{' '}
-            <strong className="text-[#0369A1] font-semibold">Mankind Pharma (Saviour)</strong>,{' '}
-            <strong className="text-[#0369A1] font-semibold">Vitabionics Healthcare</strong>,{' '}
-            <strong className="text-[#0369A1] font-semibold">Biohelix Life Science</strong>, and{' '}
-            <strong className="text-[#0369A1] font-semibold">Aviral Pharmaceuticals</strong>.
-            Every delivery includes authentic batch Certificates of Analysis (CoAs) and GST tax invoices.
+          <p className="text-[#475569] text-sm sm:text-base">
+            Direct WHO-GMP manufacturer sourcing with authentic batch CoAs and GST invoices.
           </p>
         </div>
 
@@ -160,7 +153,7 @@ export const ProductCatalogSection: React.FC<ProductCatalogSectionProps> = ({
                 </h3>
 
                 {/* Molecule / Short Description */}
-                <p className="text-xs text-[#475569] leading-relaxed line-clamp-2 mb-2.5">
+                <p className="text-xs text-[#475569] leading-snug line-clamp-1 mb-2.5">
                   {product.description}
                 </p>
 

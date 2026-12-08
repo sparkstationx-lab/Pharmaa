@@ -119,9 +119,28 @@ function AppContent() {
             />
           }
         />
-        <Route path="/markets" element={<Markets />} />
-        <Route path="/insights" element={<Insights />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route
+          path="/markets"
+          element={
+            <Markets
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
+        <Route
+          path="/insights"
+          element={
+            <Insights
+              onOpenQuoteModal={handleOpenQuoteModal}
+              onOpenMeetingModal={handleOpenMeetingModal}
+            />
+          }
+        />
+        <Route
+          path="/contact"
+          element={<Contact onOpenMeetingModal={handleOpenMeetingModal} />}
+        />
         <Route path="/book-a-meeting" element={<BookMeeting />} />
         <Route path="/book-meeting" element={<BookMeeting />} />
         <Route path="*" element={<Navigate to="/" replace />} />

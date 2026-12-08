@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Calendar, Menu, X } from 'lucide-react';
 import logoImg from '../assets/logo1.jpg';
@@ -29,16 +29,59 @@ const NAV_ITEMS: NavItemDef[] = [
 export const Header: React.FC<HeaderProps> = ({ onOpenQuoteModal, onOpenMeetingModal }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
+  const lastScrollYRef = useRef(0);
+  const tickingRef = useRef(false);
   const navigate = useNavigate();
   const location = useLocation();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 15);
+    setIsVisible(true);
+    lastScrollYRef.current = window.scrollY;
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (mobileMenuOpen) {
+      setIsVisible(true);
+    }
+  }, [mobileMenuOpen]);
+
+  useEffect(() => {
+    lastScrollYRef.current = window.scrollY;
+
+    const updateScrollState = () => {
+      const currentScrollY = Math.max(window.scrollY, 0);
+      const lastScrollY = lastScrollYRef.current;
+      const delta = currentScrollY - lastScrollY;
+
+      setIsScrolled(currentScrollY > 15);
+
+      if (mobileMenuOpen || currentScrollY <= 80) {
+        setIsVisible(true);
+        lastScrollYRef.current = currentScrollY;
+      } else if (delta < -2) {
+        // Reappear immediately when scrolling up
+        setIsVisible(true);
+        lastScrollYRef.current = currentScrollY;
+      } else if (delta > 6) {
+        // Hide smoothly when scrolling down past threshold
+        setIsVisible(false);
+        lastScrollYRef.current = currentScrollY;
+      }
+
+      tickingRef.current = false;
     };
+
+    const handleScroll = () => {
+      if (!tickingRef.current) {
+        tickingRef.current = true;
+        window.requestAnimationFrame(updateScrollState);
+      }
+    };
+
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [mobileMenuOpen]);
 
   const isItemActive = (path: string) => {
     if (path === '/') {
@@ -49,6 +92,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenQuoteModal, onOpenMeetingM
 
   const handleNavClick = (item: NavItemDef) => {
     setMobileMenuOpen(false);
+    setIsVisible(true);
     navigate(item.path);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -56,7 +100,12 @@ export const Header: React.FC<HeaderProps> = ({ onOpenQuoteModal, onOpenMeetingM
   return (
     <header
       id="site-header"
-      className="sticky top-2 sm:top-4 z-50 w-full max-w-[1280px] mx-auto px-3 sm:px-6 my-2 sm:my-3 transition-all duration-300"
+      onFocusCapture={() => setIsVisible(true)}
+      className={`sticky top-2 sm:top-4 z-50 w-full max-w-[1280px] mx-auto px-3 sm:px-6 my-2 sm:my-3 transition-[transform,opacity] duration-300 ease-out will-change-transform ${
+        isVisible
+          ? 'translate-y-0 opacity-100 pointer-events-auto'
+          : '-translate-y-[calc(100%+24px)] opacity-0 pointer-events-none'
+      }`}
     >
       <div
         className={`bg-[#FBFAF6]/92 backdrop-blur-md border transition-all duration-300 rounded-2xl ${

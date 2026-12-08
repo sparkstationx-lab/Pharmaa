@@ -234,10 +234,8 @@ export const Certificates: React.FC<CertificatesPageProps> = ({
               Regulatory Licenses &amp; Accreditation Certificates
             </h1>
 
-            <p className="text-base sm:text-lg text-[#334155] leading-relaxed mb-8">
-              Jadon Pharmaceuticals India Private Limited operates with complete statutory transparency.
-              Below are our registered drug licenses, international WHO-GDP quality certifications,
-              cold-chain thermal mappings, and authorized manufacturer distribution mandates.
+            <p className="text-base text-[#334155] mb-7">
+              Active CDSCO drug licenses, WHO-GDP certifications, cold-chain validations, and manufacturer mandates.
             </p>
 
             {/* Quick Action Badges */}
@@ -496,9 +494,9 @@ export const Certificates: React.FC<CertificatesPageProps> = ({
                         </div>
                         <div className="flex items-start gap-1">
                           <strong className="text-[#082F49] font-mono-ui text-[11px] shrink-0">
-                            Authorized Scope:
+                            Scope:
                           </strong>
-                          <span className="text-[11px] line-clamp-2">{cert.scope}</span>
+                          <span className="text-[11px] line-clamp-1">{cert.scope}</span>
                         </div>
                       </div>
 
@@ -549,7 +547,7 @@ export const Certificates: React.FC<CertificatesPageProps> = ({
                       Compliance Specifications &amp; Clauses
                     </span>
                     <ul className="space-y-1.5">
-                      {cert.keyPoints.slice(0, 3).map((point, idx) => (
+                      {cert.keyPoints.slice(0, 2).map((point, idx) => (
                         <li key={idx} className="flex items-start gap-2 text-xs text-[#334155]">
                           <CheckCircle2 className="w-3.5 h-3.5 text-[#0284C7] shrink-0 mt-0.5" />
                           <span>{point}</span>
@@ -612,10 +610,8 @@ export const Certificates: React.FC<CertificatesPageProps> = ({
             <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-4">
               Need Stamped Originals or Notarized Vendor Dossiers?
             </h3>
-            <p className="text-sm text-[#475569] leading-relaxed mb-6">
-              Our regulatory affairs desk provides comprehensive institutional vendor packs containing
-              attested copies of Form 20B/21B, WHO-GDP audit summaries, GST registration certificates,
-              bank mandate authorizations, and manufacturer distributor letters for direct hospital empanelment.
+            <p className="text-sm text-[#475569] mb-6">
+              Attested Form 20B/21B, WHO-GDP summaries, GST certificates, and distributor letters for hospital empanelment.
             </p>
 
             <div className="flex flex-wrap gap-4">

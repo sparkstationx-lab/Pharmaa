@@ -17,14 +17,9 @@ export const SpecialtyServicesSection: React.FC<SpecialtyServicesSectionProps> =
           <span className="block font-mono-ui text-xs uppercase tracking-[0.14em] text-[#A38442] font-bold mb-2">
             04 · Operational Capabilities
           </span>
-          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3">
+          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2]">
             Regulated Wholesale, Cold-Chain &amp; Institutional Supply.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            Operating from our centralized Gwalior distribution depot, Jadon Pharmaceuticals integrates
-            WHO-GDP certified warehousing, unbroken 2°C–8°C cold-chain logistics, and dedicated account
-            management for hospitals, clinics, and government healthcare procurement.
-          </p>
         </div>
 
         {/* 4-Card Service Grid */}

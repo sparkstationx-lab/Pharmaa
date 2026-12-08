@@ -212,8 +212,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                 <h3 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                   {product.mfg || 'Authorized Primary Manufacturer'}
                 </h3>
-                <p className="text-xs text-[#475569] leading-relaxed mb-3">
-                  Procured exclusively via authorized wholesale distribution agreements. Every consignment originates directly from audited WHO-GMP / US-FDA production sites with zero secondary market exposure.
+                <p className="text-xs text-[#475569] mb-3">
+                  Direct sourcing from audited WHO-GMP / US-FDA manufacturing sites.
                 </p>
                 <div className="flex items-center gap-2 text-xs font-mono-ui text-[#0369A1] font-semibold border-t border-[#BAE6FD]/50 pt-2.5">
                   <Building2 className="w-3.5 h-3.5 text-[#0284C7]" />
@@ -395,13 +395,9 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
               <Stethoscope className="w-3.5 h-3.5 text-[#0284C7]" />
               Clinical Pharmacotherapy &amp; Indications
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight">
               Target Medical Conditions &amp; Treatment Indications
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Approved clinical conditions, institutional diagnoses, and therapeutic indications for {product.name}.
-              Supplied strictly for registered hospital pharmacies, critical care units, and institutional healthcare formularies.
-            </p>
           </div>
 
           {/* High-Contrast Badges for Therapeutic Classification */}
@@ -486,9 +482,6 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                     Primary Hospital Units
                   </h3>
                 </div>
-                <p className="text-xs text-[#475569] leading-relaxed mb-4">
-                  Commonly requisitioned across specialized departmental formularies:
-                </p>
                 <div className="flex flex-wrap items-center gap-2">
                   {product.targetDepartments.map((dept, i) => (
                     <span
@@ -525,12 +518,9 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                 <Activity className="w-3.5 h-3.5 text-[#0284C7]" />
                 Primary Pharmacological Action &amp; Molecular Profile
               </span>
-              <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+              <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight">
                 Mechanism of Action, Dynamics &amp; Kinetics
               </h2>
-              <p className="text-base text-[#475569] leading-relaxed">
-                Biochemical mechanism of action, receptor binding affinity, pharmacodynamic response profile, and clinical pharmacokinetic parameters for {product.name}.
-              </p>
             </div>
 
             {/* Primary Mechanism of Action (MOA) Hero Card */}
@@ -682,12 +672,9 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
               <FileCheck2 className="w-3.5 h-3.5 text-[#0284C7]" />
               Evidence-Based Guidelines &amp; Institutional Protocols
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#082F49] tracking-tight leading-tight">
               Clinical Guidelines &amp; Hospital Formulary Protocols
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Standardized hospital dosing regimens, international consensus guidelines, organ clearance adjustments, and critical safety parameters for {product.name}.
-            </p>
           </div>
 
           {/* Dosing Guidelines Cards */}
@@ -780,9 +767,6 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                       Contraindications &amp; Safety Warnings
                     </h3>
                   </div>
-                  <p className="text-xs text-rose-800 leading-relaxed mb-4">
-                    Do not administer in the presence of the following documented clinical contraindications or high-risk drug interactions:
-                  </p>
                   <ul className="space-y-3 text-xs sm:text-sm text-rose-900">
                     {product.contraindications.map((contra, i) => (
                       <li key={i} className="flex items-start gap-3 bg-white/80 p-3 rounded-xl border border-rose-200">
@@ -832,8 +816,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                 <h4 className="font-editorial text-lg font-bold mb-2">
                   Direct Consignment from Central Depot
                 </h4>
-                <p className="text-xs text-white/80 leading-relaxed mb-4">
-                  All consignments for {product.name} are dispatched under verified chain of custody directly from our WHO-GDP compliant depot in Gwalior, Madhya Pradesh.
+                <p className="text-xs text-white/80 mb-4">
+                  Verified chain-of-custody dispatch from our WHO-GDP Gwalior depot.
                 </p>
                 <button
                   type="button"
@@ -862,8 +846,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                   <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                     Direct Sourcing Exclusively
                   </h4>
-                  <p className="text-xs text-[#475569] leading-relaxed">
-                    Zero secondary or speculative stock. Procured directly from authorized manufacturing plants under strict commercial agreements.
+                  <p className="text-xs text-[#475569]">
+                    Direct from authorized WHO-GMP plants—zero secondary stock.
                   </p>
                 </div>
               </div>
@@ -876,8 +860,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                   <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                     Calibrated Thermal Shippers
                   </h4>
-                  <p className="text-xs text-[#475569] leading-relaxed">
-                    Continuous multi-probe temperature loggers inside phase-change shippers ensure zero thermal excursions from Gwalior Depot to your receiving dock.
+                  <p className="text-xs text-[#475569]">
+                    Data-logged PCM shippers from Gwalior Depot to receiving dock.
                   </p>
                 </div>
               </div>
@@ -890,8 +874,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
                   <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                     Manufacturer CoA Included
                   </h4>
-                  <p className="text-xs text-[#475569] leading-relaxed">
-                    Every batch release is backed by the authentic Certificate of Analysis from the analytical testing laboratory, verifying potency and sterility.
+                  <p className="text-xs text-[#475569]">
+                    Original analytical Certificate of Analysis with every lot.
                   </p>
                 </div>
               </div>
@@ -998,9 +982,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({
             <h2 className="font-editorial text-3xl sm:text-5xl font-bold tracking-tight mb-4">
               Procure {product.name} for Your Institution
             </h2>
-            <p className="text-base sm:text-lg text-white/90 leading-relaxed mb-8">
-              Send our commercial desk your required lot volume and institutional delivery dock address.
-              We provide formal rate contracts, batch release certificates, and logistics schedules within 24 hours.
+            <p className="text-sm sm:text-base text-white/90 mb-8">
+              Formal rate contracts, batch CoAs, and dispatch schedules within 24 hours.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

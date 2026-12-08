@@ -111,29 +111,25 @@ export const STRUCTURE_STEPS: StructureStep[] = [
     step: '01',
     title: 'WHO-GMP Manufacturers',
     subtitle: 'Authorized Direct Sourcing',
-    details:
-      'Direct distribution alliances with leading pharmaceutical manufacturers including Senores Pharmaceuticals and Concord Biotech (INCA), securing authentic hospital-grade formulations.',
+    details: 'Direct lines from Senores Pharmaceuticals and Concord Biotech (INCA).',
   },
   {
     step: '02',
-    title: 'Jadon Pharmaceuticals Hub',
-    subtitle: 'Gwalior (M.P.) Central Depot',
-    details:
-      'Centralized wholesale facility operating under strict WHO-GDP compliance and Drug License Wholesale-819-A, featuring regulated quarantine, batch sorting, and quality controls.',
+    title: 'Gwalior Central Depot',
+    subtitle: 'WHO-GDP Hub · Lic. 819-A',
+    details: 'Regulated quarantine, batch sorting, and statutory quality checks.',
   },
   {
     step: '03',
-    title: 'Active Cold-Chain & Storage',
-    subtitle: '2°C–8°C Monitored Logistics',
-    details:
-      'Active telemetry refrigeration and temperature-validated packaging ensuring unbroken cold-chain transit for plasma derivatives, critical care injectables, and biologicals.',
+    title: 'Active Cold-Chain',
+    subtitle: '2°C–8°C Monitored Transit',
+    details: 'IoT-monitored refrigeration and validated thermal packouts.',
   },
   {
     step: '04',
-    title: 'PAN-India Clinical Handover',
-    subtitle: 'Hospitals, Clinics & Pharmacies',
-    details:
-      'Verified delivery to licensed institutional buyers with complete batch traceability, manufacturer Certificate of Analysis (CoA), and GST tax invoices.',
+    title: 'Clinical Handover',
+    subtitle: 'Hospitals & Pharmacies',
+    details: 'Licensed delivery with batch CoAs and GST invoices.',
   },
 ];
 
@@ -160,32 +156,28 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     id: 'serv-01',
     icon: '❄',
     title: 'Active Cold-Chain Storage & Transit',
-    description:
-      'WHO-GDP certified 2°C–8°C refrigerated warehousing in Gwalior (M.P.) with real-time IoT temperature data logging and calibrated insulated transit packouts.',
+    description: 'WHO-GDP 2°C–8°C warehousing in Gwalior with IoT temperature logging.',
     linkText: 'Cold-Chain Protocol',
   },
   {
     id: 'serv-02',
     icon: 'Rx',
-    title: 'Hospital & Institutional Distribution',
-    description:
-      'Direct scheduled supply to tertiary hospital departments, critical-care units, and pharmacy networks with genuine manufacturer CoAs and tax invoices.',
+    title: 'Hospital & Institutional Supply',
+    description: 'Scheduled supply to tertiary hospitals and pharmacies with CoAs and GST invoices.',
     linkText: 'Institutional Framework',
   },
   {
     id: 'serv-03',
     icon: '⚕',
-    title: 'Government & Military Procurement',
-    description:
-      'Empaneled wholesale capacity for state healthcare departments, defense medical procurement, armed forces hospitals, and institutional healthcare tenders.',
+    title: 'Government & Military Tenders',
+    description: 'Empaneled wholesale supply for state healthcare and defense medical procurement.',
     linkText: 'Tender Capabilities',
   },
   {
     id: 'serv-04',
     icon: '◈',
-    title: 'Batch Traceability & Quality Assurance',
-    description:
-      'End-to-end chain of custody with CDSCO compliance under License Wholesale-819-A, verifying genuine batch sourcing from WHO-GMP certified facilities.',
+    title: 'Batch Traceability & QA',
+    description: 'CDSCO Wholesale-819-A chain of custody from WHO-GMP facilities.',
     linkText: 'Compliance Dossier',
   },
 ];
@@ -205,53 +197,47 @@ export const TOP_MARKETS: MarketItem[] = [
 export const SHIPMENT_PATTERNS: ShipmentPattern[] = [
   {
     id: 'ship-01',
-    route: 'GWALIOR CENTRAL DEPOT → TERTIARY HOSPITAL NETWORK',
+    route: 'GWALIOR DEPOT → TERTIARY HOSPITAL NETWORK',
     title: 'Critical Care Cold-Chain Corridor (2°C–8°C).',
-    description:
-      'Consignment of plasma derivatives and critical-care infusions dispatched with active IoT temperature sensors, recording zero excursion throughout transit.',
-    entity: 'Leading Regional Tertiary Hospital Desk',
-    meta: 'Wholesale-819-A Release · Calibrated Cold-Pack · Verified CoA',
+    description: 'Plasma and ICU infusions dispatched with IoT sensors and zero thermal excursions.',
+    entity: 'Regional Tertiary Hospital Desk',
+    meta: 'Lic. Wholesale-819-A · Calibrated Cold-Pack · Verified CoA',
   },
   {
     id: 'ship-02',
-    route: 'MANUFACTURER PARTNER → JADON PHARMACEUTICALS WAREHOUSE',
-    title: 'Senores & Concord Biotech (INCA) Specialty Sourcing.',
-    description:
-      'Direct authorized manufacturer intake received at Gwalior facility, quarantined, quality audited, and indexed into batch-traceable distribution inventory.',
-    entity: 'Authorized Manufacturer Distribution Line',
-    meta: 'Direct Manufacturer Invoiced · WHO-GDP Verified · Full Traceability',
+    route: 'MANUFACTURER → GWALIOR WAREHOUSE',
+    title: 'Senores & Concord Biotech (INCA) Sourcing.',
+    description: 'Direct manufacturer intake quarantined, audited, and indexed by batch.',
+    entity: 'Authorized Manufacturer Line',
+    meta: 'Direct Invoiced · WHO-GDP Verified · Batch Traceable',
   },
   {
     id: 'ship-03',
-    route: 'CENTRAL WAREHOUSE → GOVERNMENT & MILITARY MEDICAL STORES',
-    title: 'Institutional Healthcare Framework Supply.',
-    description:
-      'High-volume consignment fulfilled against institutional healthcare tender specifications, complete with batch-testing certificates, GST invoices, and port handover.',
-    entity: 'Defense & State Healthcare Procurement Board',
-    meta: 'Government Tender Batch · Legalized CoAs · Signed Delivery',
+    route: 'CENTRAL WAREHOUSE → GOVT & MILITARY STORES',
+    title: 'Institutional Healthcare Tender Supply.',
+    description: 'Bulk tender fulfillment with batch CoAs, GST invoices, and verified handover.',
+    entity: 'Defense & State Procurement Board',
+    meta: 'Tender Batch · Verified CoAs · Signed Delivery',
   },
 ];
 
 export const INSIGHT_ARTICLES: InsightArticle[] = [
   {
     id: 'ins-01',
-    tag: 'REGULATORY COMPLIANCE · CDSCO STANDARDS',
-    title: 'Wholesale Drug License Wholesale-819-A Governance',
-    summary:
-      'How Jadon Pharmaceuticals enforces statutory compliance, proper storage condition maintenance, and authorized B2B wholesale distribution across India.',
+    tag: 'REGULATORY COMPLIANCE · CDSCO',
+    title: 'Wholesale License Wholesale-819-A Governance',
+    summary: 'Statutory compliance and authorized B2B distribution standards.',
   },
   {
     id: 'ins-02',
-    tag: 'COLD-CHAIN INTEGRITY · WHO-GDP PROTOCOL',
-    title: '2°C–8°C Active Telemetry in Pharmaceutical Logistics',
-    summary:
-      'A deep dive into Gwalior warehouse cold-room calibration, temperature data logging, and active packout strategies for biologicals and plasma products.',
+    tag: 'COLD-CHAIN · WHO-GDP',
+    title: '2°C–8°C Active Telemetry in Logistics',
+    summary: 'Cold-room calibration, logging, and packouts for biologicals.',
   },
   {
     id: 'ins-03',
-    tag: 'INSTITUTIONAL BUYER ONBOARDING',
-    title: 'Drug License & GST Compliance Requirements for Purchasers',
-    summary:
-      'Mandatory documentation protocols ensuring all supplies are delivered strictly to verified, licensed hospitals, clinics, and pharmacies.',
+    tag: 'BUYER ONBOARDING',
+    title: 'Drug License & GST Buyer Requirements',
+    summary: 'KYC documentation required for licensed hospitals and pharmacies.',
   },
 ];

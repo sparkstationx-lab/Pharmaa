@@ -109,15 +109,8 @@ export const Products: React.FC<ProductsProps> = ({
               Critical Care, Hospital Injectables &amp; Specialty Formulations.
             </h1>
 
-            <p className="text-base sm:text-lg text-[#334155] leading-relaxed mb-6">
-              Direct authorized distribution lines from premier pharmaceutical manufacturers including{' '}
-              <strong className="text-[#0369A1] font-semibold">Senores Pharmaceuticals</strong>,{' '}
-              <strong className="text-[#0369A1] font-semibold">Concord Biotech (INCA)</strong>,{' '}
-              <strong className="text-[#0369A1] font-semibold">Mankind Pharma (Saviour)</strong>,{' '}
-              <strong className="text-[#0369A1] font-semibold">Vitabionics Healthcare</strong>,{' '}
-              <strong className="text-[#0369A1] font-semibold">Biohelix Life Science</strong>, and{' '}
-              <strong className="text-[#0369A1] font-semibold">Aviral Pharmaceuticals</strong>.
-              All batches are released with authentic manufacturer Certificates of Analysis (CoAs) and GST tax invoices.
+            <p className="text-base text-[#334155] mb-6">
+              Direct WHO-GMP lines with authentic batch CoAs and GST invoices.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono-ui text-[#0369A1]">
@@ -300,7 +293,7 @@ export const Products: React.FC<ProductsProps> = ({
                     </h3>
 
                     {/* Generic / Description */}
-                    <p className="text-xs text-[#475569] leading-relaxed mb-4 line-clamp-3">
+                    <p className="text-xs text-[#475569] leading-snug mb-4 line-clamp-2">
                       {product.description}
                     </p>
 
@@ -386,8 +379,8 @@ export const Products: React.FC<ProductsProps> = ({
                 <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                   CDSCO Licensed Wholesale
                 </h4>
-                <p className="text-xs text-[#475569] leading-relaxed">
-                  Operating under Wholesale License Wholesale-819-A (Form 20B/21B). Strict B2B supply exclusively to licensed hospital pharmacies and registered institutions.
+                <p className="text-xs text-[#475569]">
+                  License Wholesale-819-A (Form 20B/21B) for licensed B2B buyers only.
                 </p>
               </div>
             </div>
@@ -400,8 +393,8 @@ export const Products: React.FC<ProductsProps> = ({
                 <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                   Active 2°C–8°C Cold-Chain
                 </h4>
-                <p className="text-xs text-[#475569] leading-relaxed">
-                  Calibrated temperature data loggers inside insulated thermal shippers. End-to-end telemetry monitored from Gwalior Depot to final receiving dock.
+                <p className="text-xs text-[#475569]">
+                  Calibrated data loggers inside insulated thermal shippers.
                 </p>
               </div>
             </div>
@@ -414,8 +407,8 @@ export const Products: React.FC<ProductsProps> = ({
                 <h4 className="font-editorial text-lg font-bold text-[#082F49] mb-1">
                   Batch Release &amp; CoA
                 </h4>
-                <p className="text-xs text-[#475569] leading-relaxed">
-                  Every consignment travels with authentic manufacturer analytical release certificates, test documentation, and GST-compliant invoices.
+                <p className="text-xs text-[#475569]">
+                  Manufacturer CoAs and GST invoices with every consignment.
                 </p>
               </div>
             </div>
@@ -434,9 +427,8 @@ export const Products: React.FC<ProductsProps> = ({
             <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-4">
               Need formulary rates or bulk institutional quotes?
             </h2>
-            <p className="text-base sm:text-lg text-white/90 leading-relaxed mb-8">
-              Send our commercial desk your required molecule list, monthly volume, and hospital delivery destination.
-              We provide authorized pricing, batch release schedules, and compliance dossiers inside 24 hours.
+            <p className="text-sm sm:text-base text-white/90 mb-8">
+              Authorized pricing, batch timelines, and compliance dossiers within 24 hours.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

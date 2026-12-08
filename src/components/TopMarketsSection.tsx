@@ -15,14 +15,9 @@ export const TopMarketsSection: React.FC<TopMarketsSectionProps> = ({ onOpenQuot
           <span className="block font-mono-ui text-xs uppercase tracking-[0.14em] text-[#A38442] font-bold mb-2">
             05 · PAN-India Distribution Network
           </span>
-          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3">
+          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2]">
             Healthcare Markets &amp; Institutional Segments We Supply.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            Operating a nationwide pharmaceutical wholesale corridor from Gwalior (M.P.), Jadon Pharmaceuticals
-            supplies accredited tertiary hospitals, military medical commands, government procurement boards,
-            and licensed retail and hospital pharmacies across India.
-          </p>
         </div>
 
         {/* Desktop 10-Column Interlocking Honeycomb Hexagonal Layout */}

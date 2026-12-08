@@ -17,14 +17,9 @@ export const OperationsCollageSection: React.FC = () => {
           <span className="block font-mono-ui text-xs uppercase tracking-[0.14em] text-[#A38442] font-bold mb-2">
             01 · Central Depot · Gwalior (M.P.)
           </span>
-          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3">
+          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2]">
             WHO-GDP Compliant Warehousing &amp; Distribution Operations.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            Operating under CDSCO Wholesale Drug License <strong className="text-[#0369A1] font-semibold">Wholesale-819-A</strong>,
-            our central warehousing facility in Gwalior, Madhya Pradesh maintains active 2°C–8°C cold-room infrastructure,
-            systematic batch quarantine, and verified chain-of-custody protocols for critical-care therapeutics.
-          </p>
         </div>
 
         {/* Asymmetrical Operations Collage Grid */}

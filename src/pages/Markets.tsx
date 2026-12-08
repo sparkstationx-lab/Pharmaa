@@ -91,10 +91,8 @@ export const Markets: React.FC<MarketsPageProps> = ({
                 Delivering Pharmaceutical Excellence Across Borders.
               </h1>
 
-              <p className="text-base sm:text-lg text-[#334155] leading-relaxed mb-8">
-                Operating under CDSCO Wholesale License Wholesale-819-A, Jadon Pharmaceuticals manages rigorous
-                supply chains connecting WHO-GMP manufacturing plants to tertiary care hospitals, institutional
-                tenders, and authorized medical importers across India, the Middle East, Southeast Asia, and Africa.
+              <p className="text-base text-[#334155] mb-7">
+                CDSCO-licensed pharmaceutical supply across India, the Middle East, Southeast Asia, and Africa.
               </p>
 
               <div className="flex flex-wrap items-center gap-3">
@@ -136,23 +134,23 @@ export const Markets: React.FC<MarketsPageProps> = ({
                     <ShieldCheck className="w-5 h-5 text-[#0284C7] shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-[#082F49] block font-semibold">CDSCO Wholesale License 819-A</strong>
-                      <span className="text-[#475569] text-xs">Full statutory authority for domestic wholesale and international export shipments.</span>
+                      <span className="text-[#475569] text-xs">Licensed domestic wholesale &amp; global export.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-3 rounded-xl bg-[#F0F9FF] border border-[#BAE6FD]/80">
                     <ThermometerSnowflake className="w-5 h-5 text-[#0284C7] shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-[#082F49] block font-semibold">Active 2°C–8°C Cold-Chain Tracking</strong>
-                      <span className="text-[#475569] text-xs">Calibrated IoT thermal monitoring across air cargo and land transit routes.</span>
+                      <strong className="text-[#082F49] block font-semibold">Active 2°C–8°C Cold-Chain</strong>
+                      <span className="text-[#475569] text-xs">IoT thermal monitoring across air &amp; road transit.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-3 rounded-xl bg-[#F0F9FF] border border-[#BAE6FD]/80">
                     <FileCheck2 className="w-5 h-5 text-[#0284C7] shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-[#082F49] block font-semibold">Complete Dossier &amp; CoA Support</strong>
-                      <span className="text-[#475569] text-xs">WHO-GMP CoPP, batch analytical releases, and consular legalization provided.</span>
+                      <strong className="text-[#082F49] block font-semibold">Dossier &amp; CoA Support</strong>
+                      <span className="text-[#475569] text-xs">WHO-GMP CoPP, batch CoAs, and legalization.</span>
                     </div>
                   </div>
                 </div>
@@ -171,9 +169,6 @@ export const Markets: React.FC<MarketsPageProps> = ({
           <h2 className="font-editorial text-3xl sm:text-4xl font-bold text-[#082F49] tracking-tight">
             Explore Our Distribution Regions
           </h2>
-          <p className="text-sm sm:text-base text-[#475569] mt-2">
-            Select a region below to review regulatory frameworks, active distribution zones, and transit lead times.
-          </p>
         </div>
 
         {/* Region Tabs */}
@@ -393,13 +388,9 @@ export const Markets: React.FC<MarketsPageProps> = ({
             <span className="text-xs font-mono-ui uppercase tracking-wider text-[#BAE6FD] font-semibold block mb-2">
               Uncompromising Standards
             </span>
-            <h3 className="font-editorial text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            <h3 className="font-editorial text-3xl sm:text-4xl font-bold tracking-tight">
               Why Institutional Buyers Trust Our Global Export Desk
             </h3>
-            <p className="text-sm sm:text-base text-white/90 leading-relaxed">
-              Every shipment leaving our Gwalior central warehouse is backed by full regulatory oversight,
-              validated cold-chain packaging, and rigorous batch traceability.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -431,13 +422,11 @@ export const Markets: React.FC<MarketsPageProps> = ({
             <span className="font-mono-ui text-xs font-semibold uppercase tracking-wider text-[#0284C7] block mb-2">
               Global Export &amp; Tender Desk
             </span>
-            <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-3">
+            <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-2">
               Ready to Partner with Jadon Pharmaceuticals?
             </h3>
-            <p className="text-sm text-[#475569] leading-relaxed">
-              Whether you are a hospital group, government tender agency, or licensed medical importer,
-              our export desk provides dedicated dossier support, competitive wholesale pricing, and unbroken
-              cold-chain transit assurance.
+            <p className="text-sm text-[#475569]">
+              Dossier support, wholesale pricing, and validated cold-chain transit for licensed buyers.
             </p>
           </div>
 

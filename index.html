@@ -3,6 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        function isExtensionError(msg, stack, filename) {
+          var combined = [msg, stack, filename].filter(Boolean).join(' ');
+          return (
+            combined.indexOf('chrome-extension://') !== -1 ||
+            combined.indexOf('moz-extension://') !== -1 ||
+            combined.indexOf('safari-extension://') !== -1 ||
+            combined.indexOf('MetaMask') !== -1 ||
+            combined.indexOf('nkbihfbeogaeaoehlefnkodbefgpgknn') !== -1
+          );
+        }
+        window.addEventListener(
+          'error',
+          function (e) {
+            var err = e.error;
+            if (isExtensionError(e.message, err && err.stack, e.filename)) {
+              e.preventDefault();
+              e.stopImmediatePropagation();
+            }
+          },
+          true
+        );
+        window.addEventListener(
+          'unhandledrejection',
+          function (e) {
+            var r = e.reason;
+            var msg = typeof r === 'string' ? r : (r && r.message) || String(r || '');
+            var stack = r && r.stack ? r.stack : '';
+            if (isExtensionError(msg, stack, '')) {
+              e.preventDefault();
+              e.stopImmediatePropagation();
+            }
+          },
+          true
+        );
+      })();
+    </script>
     <title>Jadon Pharmaceuticals India Private Limited · Wholesale Distribution &amp; Cold-Chain Supply</title>
     <meta name="description" content="Jadon Pharmaceuticals India Private Limited is a CDSCO-authorized pharmaceutical wholesale company operating under License Wholesale-819-A in Gwalior (M.P.), supplying hospitals, clinics, and pharmacies with WHO-GDP compliant 2°C–8°C cold-chain logistics." />
     <meta property="og:title" content="Jadon Pharmaceuticals India Private Limited · Wholesale Distribution &amp; Cold-Chain Supply" />

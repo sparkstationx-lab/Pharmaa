@@ -29,10 +29,8 @@ export const CtaBand: React.FC<CtaBandProps> = ({ onOpenQuoteModal }) => {
           Request Hospital-Grade Formulations &amp; Critical-Care Quotes.
         </h2>
 
-        <p className="text-white/90 text-base sm:text-lg max-w-[660px] mx-auto mb-9 leading-relaxed">
-          Operating under CDSCO Wholesale License Wholesale-819-A. We supply tertiary hospitals,
-          military commands, and pharmacy chains with authorized manufacturer batches, unbroken
-          2°C–8°C cold-chain monitoring, and complete CoA documentation.
+        <p className="text-white/90 text-sm sm:text-base max-w-[540px] mx-auto mb-8">
+          CDSCO License Wholesale-819-A · 2°C–8°C Cold-Chain · Batch CoAs &amp; GST Invoices.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3.5">

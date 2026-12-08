@@ -81,13 +81,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuoteModal, onSe
           Hospital-Grade Formulations &amp; <em className="italic text-[#BAE6FD] font-medium font-editorial">Critical-Care Supply</em> Across India.
         </h1>
 
-        {/* Hero Lede / Description */}
-        <p className="font-editorial text-lg sm:text-xl lg:text-[22px] font-normal leading-[1.55] text-white/90 max-w-[62ch] mb-7">
-          <strong className="text-white font-semibold">Jadon Pharmaceuticals India Private Limited</strong> is
-          a regulated pharmaceutical wholesale and distribution company. We supply hospital-grade formulations,
-          critical-care therapeutics, plasma derivatives, and specialty medicine to hospitals, clinics, and pharmacies
-          with unbroken <strong className="text-white font-semibold">2°C–8°C cold-chain telemetry</strong> and full
-          batch traceability from our WHO-GDP compliant hub in <strong className="text-white font-semibold">Gwalior, Madhya Pradesh</strong>.
+        {/* Hero Lede */}
+        <p className="font-editorial text-lg sm:text-xl font-normal leading-snug text-white/90 max-w-[52ch] mb-6">
+          Regulated B2B pharmaceutical distribution with 2°C–8°C cold-chain telemetry and batch traceability from Gwalior (M.P.).
         </p>
 
         {/* Partner Distribution Relationships Badge */}

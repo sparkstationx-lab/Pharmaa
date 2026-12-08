@@ -74,9 +74,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                 <span className="text-[#0284C7] italic">cannot afford a stock-out.</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-[#334155] leading-relaxed mb-8 max-w-2xl">
-                Jadon Pharmaceuticals India Private Limited is a specialized wholesale distributor supplying tertiary hospitals,
-                clinics, and pharmacies nationwide with critical care formulations, cold-chain therapeutics, and 100% batch-verified documentation.
+              <p className="text-base sm:text-lg text-[#334155] leading-snug mb-7 max-w-xl">
+                CDSCO-licensed B2B pharmaceutical distribution for hospitals, clinics, and pharmacies across India.
               </p>
 
               {/* Impactful Trust Chips */}
@@ -121,7 +120,7 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                     </span>
                   </div>
                   <p className="text-[#475569] text-[11px] leading-snug">
-                    Dual-redundant cooling chambers with automated multi-probe continuous telemetry in Gwalior (M.P.).
+                    Automated 2°C–8°C multi-probe telemetry · Gwalior (M.P.).
                   </p>
                 </div>
               </div>
@@ -206,28 +205,22 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
               <span className="text-xs font-mono-ui uppercase tracking-wider text-[#0284C7] font-semibold block mb-3">
                 Who we are
               </span>
-              <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-6">
+              <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-7">
                 An authorized distribution house with zero tolerance for compromised supply.
               </h2>
 
-              <p className="text-base text-[#334155] leading-relaxed mb-8">
-                Operating under CDSCO Wholesale License Wholesale-819-A, we manage the procurement, climate-controlled
-                storage, and expedited dispatch of critical-care formulations. We are not speculative brokers: every box
-                originates directly from verified manufacturer production lines.
-              </p>
-
-              {/* Three Clean Pillars Instead of Dense Text */}
+              {/* Three Clean Pillars */}
               <div className="space-y-4">
                 <div className="flex items-start gap-4 p-4 rounded-xl bg-white border border-[#BAE6FD] shadow-xs">
                   <div className="w-9 h-9 rounded-lg bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0 font-bold">
                     <Check className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-sm text-[#082F49] mb-1">
+                    <h3 className="font-bold text-sm text-[#082F49] mb-0.5">
                       100% Direct Manufacturer Procurements
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                      Zero secondary-market or distress inventory. Every line is sourced straight from our authorized manufacturer alliances.
+                    <p className="text-xs sm:text-sm text-[#475569]">
+                      Zero secondary-market lots—sourced straight from authorized manufacturers.
                     </p>
                   </div>
                 </div>
@@ -237,11 +230,11 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                     <Check className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-sm text-[#082F49] mb-1">
+                    <h3 className="font-bold text-sm text-[#082F49] mb-0.5">
                       Complete Batch Dossiers &amp; Verified COAs
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                      Shipments include laboratory analytical releases verifying potency, dissolution, and sterility for hospital formulary compliance.
+                    <p className="text-xs sm:text-sm text-[#475569]">
+                      Original manufacturer CoAs and GST invoices with every shipment.
                     </p>
                   </div>
                 </div>
@@ -251,11 +244,11 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                     <Check className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-sm text-[#082F49] mb-1">
+                    <h3 className="font-bold text-sm text-[#082F49] mb-0.5">
                       Continuous 2°C–8°C Temperature Adherence
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                      Validated PCM shippers and calibrated in-transit data loggers ensure strict cold-chain integrity from depot to dock.
+                    <p className="text-xs sm:text-sm text-[#475569]">
+                      Validated PCM shippers and calibrated data loggers from depot to dock.
                     </p>
                   </div>
                 </div>
@@ -327,12 +320,9 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
             <span className="text-xs font-mono-ui uppercase tracking-wider text-[#0284C7] font-semibold block mb-2">
               Leadership
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight">
               The desk you're actually talking to.
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Family-run, professionally staffed. Every institutional contract and quotation is signed off by a named principal director, not a rotating call-centre queue.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -359,9 +349,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                   <p className="font-mono-ui text-xs text-[#0284C7] uppercase tracking-wider font-semibold mb-3">
                     Director · Commercial &amp; Institutional Supply
                   </p>
-                  <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">
-                    Leads commercial strategy, rate contracts, and key manufacturer alliances with Senores and Concord Biotech.
-                    Authorizes institutional supply tenders with transparent pricing continuity.
+                  <p className="text-xs sm:text-sm text-[#475569] leading-snug mb-4">
+                    Leads commercial strategy, institutional rate contracts, and manufacturer alliances.
                   </p>
                 </div>
                 <div className="pt-4 border-t border-[#BAE6FD]/60 flex items-center justify-between text-[11px] font-mono-ui text-[#0369A1]">
@@ -397,9 +386,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                   <p className="font-mono-ui text-xs text-[#0284C7] uppercase tracking-wider font-semibold mb-3">
                     Director · Logistics &amp; Cold-Chain Operations
                   </p>
-                  <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">
-                    Directs Central Depot operations, active 2°C–8°C chambers, transit data logging,
-                    and nationwide express corridors, enforcing zero-excursion delivery protocols.
+                  <p className="text-xs sm:text-sm text-[#475569] leading-snug mb-4">
+                    Directs Gwalior depot operations, 2°C–8°C chambers, and nationwide dispatch corridors.
                   </p>
                 </div>
                 <div className="pt-4 border-t border-[#BAE6FD]/60 flex items-center justify-between text-[11px] font-mono-ui text-[#0369A1]">
@@ -435,9 +423,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                   <p className="font-mono-ui text-xs text-[#0284C7] uppercase tracking-wider font-semibold mb-3">
                     Founder &amp; Chairman
                   </p>
-                  <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">
-                    Founded the enterprise with a core commitment to pharmaceutical integrity, ethical distribution,
-                    and direct healthcare supply under CDSCO statutory governance.
+                  <p className="text-xs sm:text-sm text-[#475569] leading-snug mb-4">
+                    Oversees corporate governance, ethical distribution, and CDSCO statutory compliance.
                   </p>
                 </div>
                 <div className="pt-4 border-t border-[#BAE6FD]/60 flex items-center justify-between text-[11px] font-mono-ui text-[#0369A1]">
@@ -460,12 +447,9 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
             <span className="text-xs font-mono-ui uppercase tracking-wider text-[#0284C7] font-semibold block mb-2">
               How we're structured
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight">
               Three divisions, one unified standard.
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Every hospital dispatch is managed end-to-end by dedicated professionals with clear lines of accountability.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -565,11 +549,6 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
               <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-6">
                 The documentation defines the delivery.
               </h2>
-              <p className="text-base text-[#334155] leading-relaxed mb-6">
-                Our distribution model is grounded in audit-proof compliance. Every manufacturer in our network
-                is qualified against rigorous national and international benchmarks—WHO-GMP as baseline,
-                with US-FDA and EU-GMP certifications across primary sterile manufacturing partner sites.
-              </p>
 
               {/* 4 Clean Quality Safeguards */}
               <div className="space-y-3 font-mono-ui text-xs">
@@ -627,7 +606,7 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                     </span>
                   </div>
                   <p className="text-[#475569] text-[11px]">
-                    Validated packaging using phase-change materials for multi-day uninterrupted transit across India.
+                    Validated PCM packaging for multi-day transit across India.
                   </p>
                 </div>
               </div>
@@ -643,12 +622,9 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
             <span className="text-xs font-mono-ui uppercase tracking-wider text-[#0284C7] font-semibold block mb-2">
               What we don't do
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight">
               A business defined as much by what we turn down.
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Pharmaceutical supply is a domain where compromises endanger lives. We uphold unambiguous boundaries.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -660,8 +636,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
               <h3 className="font-editorial text-2xl font-bold text-[#082F49] mb-2">
                 No Grey-Market Stock
               </h3>
-              <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                Every batch is traceable to a single authorized manufacturing partner. We never buy parallel imports, secondary-market lots, or auction liquidations.
+              <p className="text-xs sm:text-sm text-[#475569] leading-snug">
+                No parallel imports, secondary-market lots, or liquidation stock.
               </p>
             </div>
 
@@ -673,8 +649,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
               <h3 className="font-editorial text-2xl font-bold text-[#082F49] mb-2">
                 No Cold-Chain Shortcuts
               </h3>
-              <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                If an in-transit logger reveals a temperature excursion exceeding manufacturer limits, the parcel is quarantined immediately. We never negotiate on drug potency.
+              <p className="text-xs sm:text-sm text-[#475569] leading-snug">
+                Any parcel showing a logger temperature excursion is quarantined immediately.
               </p>
             </div>
 
@@ -686,8 +662,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
               <h3 className="font-editorial text-2xl font-bold text-[#082F49] mb-2">
                 No Unlicensed Sales
               </h3>
-              <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                We supply strictly to registered hospitals, institutions, and pharmacies with validated Form 20B/21B licenses and active GSTIN numbers.
+              <p className="text-xs sm:text-sm text-[#475569] leading-snug">
+                Supply strictly to licensed buyers with verified Form 20B/21B and GSTIN.
               </p>
             </div>
           </div>
@@ -701,12 +677,9 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
             <span className="text-xs font-mono-ui uppercase tracking-wider text-[#0284C7] font-semibold block mb-2">
               Authorized Alliances
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight mb-4">
+            <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#082F49] tracking-tight leading-tight">
               Strategic distribution relationships.
             </h2>
-            <p className="text-base text-[#475569] leading-relaxed">
-              Direct wholesale relationships providing hospitals with certified access to critical therapeutic portfolios.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -715,12 +688,11 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                 <span className="inline-block bg-[#E0F2FE] text-[#0369A1] font-mono-ui text-xs font-semibold px-3 py-1 rounded-md mb-4">
                   Direct Authorized Partner
                 </span>
-                <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-3">
+                <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-2">
                   Senores Pharmaceuticals
                 </h3>
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-6">
-                  Comprehensive critical care portfolio covering systemic anti-infectives, cardiology formulations,
-                  and hospital injectables sourced directly from US-FDA and WHO-GMP approved production lines.
+                <p className="text-xs sm:text-sm text-[#475569] leading-snug mb-6">
+                  Critical-care anti-infectives, cardiology, and injectables from US-FDA / WHO-GMP plants.
                 </p>
               </div>
               <div className="pt-4 border-t border-[#BAE6FD]/60 text-xs font-mono-ui text-[#0284C7] flex items-center gap-2">
@@ -734,12 +706,11 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
                 <span className="inline-block bg-[#E0F2FE] text-[#0369A1] font-mono-ui text-xs font-semibold px-3 py-1 rounded-md mb-4">
                   Direct Authorized Partner
                 </span>
-                <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-3">
+                <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-[#082F49] mb-2">
                   Concord Biotech (INCA)
                 </h3>
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-6">
-                  Specialized immunosuppressants, oncology injectables, nephrology products, and complex fermentation-derived
-                  medicines maintained under strict continuous 2°C–8°C cold-chain standards.
+                <p className="text-xs sm:text-sm text-[#475569] leading-snug mb-6">
+                  Immunosuppressants, oncology injectables, and nephrology formulations under 2°C–8°C control.
                 </p>
               </div>
               <div className="pt-4 border-t border-[#BAE6FD]/60 text-xs font-mono-ui text-[#0284C7] flex items-center gap-2">
@@ -762,9 +733,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal, onOpenMeetingMod
             <h2 className="font-editorial text-3xl sm:text-5xl font-bold tracking-tight mb-4">
               If you supply hospitals, clinics, or tender desks, we should talk.
             </h2>
-            <p className="text-base sm:text-lg text-white/90 leading-relaxed mb-8">
-              Send us the molecule, required volume, and delivery institution.
-              Our commercial desk will reply with an authorized quote, batch release timeline, and compliance documentation pack inside one business day.
+            <p className="text-sm sm:text-base text-white/90 mb-8">
+              Authorized quotes, batch timelines, and compliance dossiers within 24 hours.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

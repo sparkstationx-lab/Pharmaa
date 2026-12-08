@@ -7,30 +7,26 @@ export const SupplyIntegritySection: React.FC = () => {
     {
       ref: 'CDSCO LIC. 819-A',
       icon: ShieldCheck,
-      title: 'CDSCO-Authorized Wholesale Operations',
-      description:
-        'Authorized wholesale operations conducted under Drug License Wholesale-819-A, adhering strictly to national statutory standards and regulated supply mandates.',
+      title: 'CDSCO Wholesale Operations',
+      description: 'Licensed wholesale distribution under Drug License Wholesale-819-A.',
     },
     {
       ref: 'WHO-GDP GWALIOR',
       icon: ThermometerSnowflake,
-      title: 'WHO-GDP & 2°C–8°C Cold-Chain Protocol',
-      description:
-        'Central warehousing in Gwalior (M.P.) engineered to WHO-GDP specifications, with continuous IoT temperature telemetry from storage to delivery.',
+      title: '2°C–8°C Cold-Chain Protocol',
+      description: 'WHO-GDP Gwalior depot with continuous IoT temperature monitoring.',
     },
     {
       ref: 'BATCH TRACEABILITY',
       icon: FileCheck2,
-      title: 'Certificate of Analysis (CoA) & GST Invoices',
-      description:
-        'Every batch is sourced directly from WHO-GMP certified manufacturers, delivered with verified batch numbers, manufacturer CoAs, and compliant GST invoices.',
+      title: 'Batch CoA & GST Invoicing',
+      description: 'Direct WHO-GMP sourcing with verified batch CoAs and GST invoices.',
     },
     {
       ref: 'BUYER CREDENTIALS',
       icon: UserCheck,
-      title: 'Mandatory Drug License & GST Verification',
-      description:
-        'Institutional supply is strictly provided to licensed healthcare entities with verified Drug Licenses and active GST registrations, guaranteeing zero unauthorized diversion.',
+      title: 'Mandatory DL & GST KYC',
+      description: 'Supply restricted to verified licensed healthcare entities only.',
     },
   ];
 
@@ -48,15 +44,10 @@ export const SupplyIntegritySection: React.FC = () => {
           </span>
           <h2
             id="compliance-title"
-            className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2] mb-3"
+            className="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#0369A1] leading-[1.2]"
           >
             Uncompromising Compliance. Source to Ward.
           </h2>
-          <p className="text-[#475569] text-base sm:text-lg leading-relaxed">
-            At Jadon Pharmaceuticals India Private Limited, clinical safety depends on regulatory discipline.
-            From WHO-GMP authorized production intake to hospital ward delivery, every unit complies with CDSCO
-            and WHO-GDP benchmarks.
-          </p>
         </div>
 
         {/* 4 Compliance Cards Grid */}
@@ -94,8 +85,8 @@ export const SupplyIntegritySection: React.FC = () => {
           <div className="flex items-center gap-3">
             <Lock className="w-5 h-5 text-[#0284C7] shrink-0" />
             <div className="text-xs sm:text-sm text-[#082F49]">
-              <strong className="font-semibold text-[#0369A1]">Institutional Buyer Verification Policy: </strong>
-              As a CDSCO Wholesale-819-A regulated enterprise, supplies are dispatched exclusively to verified hospital pharmacies, registered clinics, government tender authorities, and licensed retail pharmacies.
+              <strong className="font-semibold text-[#0369A1]">B2B Verification Policy: </strong>
+              Dispatched exclusively to licensed hospitals, clinics, government tenders, and pharmacies.
             </div>
           </div>
           <span className="font-mono-ui text-[11px] text-[#0284C7] font-semibold bg-[#E0F2FE] px-3 py-1 rounded-[4px] shrink-0">

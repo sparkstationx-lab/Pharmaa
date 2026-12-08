@@ -6,19 +6,19 @@ export const PillarsSection: React.FC = () => {
       num: '①',
       title: 'Authorized Distribution Alliances',
       description:
-        'Established direct relationships with premier manufacturers such as Senores Pharmaceuticals and Concord Biotech (INCA), securing verified hospital-grade formulations directly from WHO-GMP facilities.',
+        'Direct supply from WHO-GMP manufacturers including Senores Pharmaceuticals and Concord Biotech (INCA).',
     },
     {
       num: '②',
-      title: 'WHO-GDP Central Hub in Gwalior (M.P.)',
+      title: 'WHO-GDP Hub in Gwalior (M.P.)',
       description:
-        'State-of-the-art warehousing featuring active 2°C–8°C cold-chain chambers, real-time IoT temperature telemetry, calibrated thermal transit packaging, and comprehensive batch quarantine.',
+        'Active 2°C–8°C cold-chain chambers, IoT telemetry, and calibrated transit packouts.',
     },
     {
       num: '③',
-      title: 'Institutional & Government Tender Eligibility',
+      title: 'Institutional & Tender Supply',
       description:
-        'CDSCO Wholesale License Wholesale-819-A empaneled for Government healthcare departments, military medical procurement, tertiary hospital networks, and licensed pharmacy chains.',
+        'CDSCO License Wholesale-819-A supply for hospitals, government tenders, and pharmacy networks.',
     },
   ];
 
