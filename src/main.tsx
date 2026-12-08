@@ -1,7 +1,11 @@
 import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
+import {inject} from '@vercel/analytics';
 import App from './App.tsx';
 import './index.css';
+
+// Initialize Vercel Web Analytics
+inject();
 
 // Safely catch and suppress unhandled browser extension errors/rejections (e.g., MetaMask inpage.js)
 const isBrowserExtensionNoise = (text: string) =>
